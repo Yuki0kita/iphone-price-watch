@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T19:33:29+09:00",
+  "checked_at": "2026-11-30T04:21:30+09:00",
   "products": {
     "iphone-17-256": {
       "jan": "4549995649154",
@@ -34,32 +34,32 @@
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "Apple iPhone 17 Pro 256GB シルバー[ラッピング不可]KW",
-      "price": 196500,
-      "store": "測定の森Yahoo!ショッピング店",
-      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
+      "name": "★Apple国内版SIMフリー iPhone17Pro 256GB シルバー MG854J/A A3522 新品未開封 本体 eSIM専用端末♪高質ガラスフィルムと透明ケースプレゼント",
+      "price": 201580,
+      "store": "ジェーシカモバイル2号店",
+      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995648294.html",
       "in_stock": true,
       "buyback_price": 182500,
-      "safe_profit": -17500,
-      "cash_profit": -14500,
+      "safe_profit": -22580,
+      "cash_profit": -19580,
       "grade": "D",
       "buy_threshold": 169000,
-      "required_rise": 27500
+      "required_rise": 32580
     },
     "switch2-multilang": {
       "source": "yahoo",
       "jan": "4902370552683",
-      "name": "【ラッピング可】【即日発送】【新品】任天堂 Nintendo Switch 2 本体 Multi-Language System 多言語版 BEE-S-KB6AA ブラック",
-      "price": 96068,
-      "store": "電子問屋",
-      "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370552683.html",
+      "name": "★任天堂 Nintendo Switch2 Multi-Language System 多言語版 BEE-S-KB6AA ブラック 任天堂スイッチ 本体 4902370552683",
+      "price": 96070,
+      "store": "ジェーシカモバイル",
+      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile/4902370552683.html",
       "in_stock": true,
       "buyback_price": 81000,
-      "safe_profit": -18568,
-      "cash_profit": -15568,
+      "safe_profit": -18570,
+      "cash_profit": -15570,
       "grade": "D",
       "buy_threshold": 67500,
-      "required_rise": 28568
+      "required_rise": 28570
     },
     "ps5-slim-cfi-2000a01": {
       "source": "yahoo",
@@ -110,16 +110,16 @@
       "source": "yahoo",
       "jan": "4521329431529",
       "name": "(シュリンクなしBOX ペリペリ付き) ポケモンカードゲーム MEGA 拡張パック インフェルノX　1BOX",
-      "price": 17500,
+      "price": 18800,
       "store": "太郎坊 Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/taroubou/pokemon-infernox.html",
       "in_stock": true,
       "buyback_price": 15500,
-      "safe_profit": -5500,
-      "cash_profit": -2500,
+      "safe_profit": -6800,
+      "cash_profit": -3800,
       "grade": "D",
       "buy_threshold": 2000,
-      "required_rise": 15500
+      "required_rise": 16800
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
