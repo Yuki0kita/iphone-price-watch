@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T04:21:30+09:00",
+  "checked_at": "2026-11-30T10:58:20+09:00",
   "products": {
     "iphone-17-256": {
       "jan": "4549995649154",
@@ -34,17 +34,17 @@
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "★Apple国内版SIMフリー iPhone17Pro 256GB シルバー MG854J/A A3522 新品未開封 本体 eSIM専用端末♪高質ガラスフィルムと透明ケースプレゼント",
-      "price": 201580,
-      "store": "ジェーシカモバイル2号店",
-      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995648294.html",
+      "name": "Apple iPhone 17 Pro 256GB シルバー[ラッピング不可]KW",
+      "price": 196500,
+      "store": "測定の森Yahoo!ショッピング店",
+      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
       "in_stock": true,
       "buyback_price": 182500,
-      "safe_profit": -22580,
-      "cash_profit": -19580,
+      "safe_profit": -17500,
+      "cash_profit": -14500,
       "grade": "D",
       "buy_threshold": 169000,
-      "required_rise": 32580
+      "required_rise": 27500
     },
     "switch2-multilang": {
       "source": "yahoo",
@@ -65,16 +65,16 @@
       "source": "yahoo",
       "jan": "4948872415934",
       "name": "「訳あり品-外装箱傷あり」新品 プレイステーション5 Slimモデル CFI-2000A01　※量販店舗印付の場合があります、商品情報ご覧ください。",
-      "price": 134000,
+      "price": 124070,
       "store": "らいぶshop",
       "url": "https://store.shopping.yahoo.co.jp/light-hikari/4948872415934-y.html",
       "in_stock": true,
-      "buyback_price": 120700,
-      "safe_profit": -16800,
-      "cash_profit": -13800,
+      "buyback_price": 120900,
+      "safe_profit": -6670,
+      "cash_profit": -3670,
       "grade": "D",
-      "buy_threshold": 107200,
-      "required_rise": 26800
+      "buy_threshold": 107400,
+      "required_rise": 16670
     },
     "fujifilm-x100vi-black": {
       "source": "yahoo",
@@ -99,12 +99,12 @@
       "store": "カウカウSTORE",
       "url": "https://store.shopping.yahoo.co.jp/free-world/cardpack-o-024-18.html",
       "in_stock": true,
-      "buyback_price": 6300,
-      "safe_profit": -880,
-      "cash_profit": 2120,
+      "buyback_price": 5500,
+      "safe_profit": -1680,
+      "cash_profit": 1320,
       "grade": "D",
-      "buy_threshold": -7200,
-      "required_rise": 10880
+      "buy_threshold": -8000,
+      "required_rise": 11680
     },
     "pokemon-inferno-x": {
       "source": "yahoo",
@@ -114,12 +114,12 @@
       "store": "太郎坊 Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/taroubou/pokemon-infernox.html",
       "in_stock": true,
-      "buyback_price": 15500,
-      "safe_profit": -6800,
-      "cash_profit": -3800,
+      "buyback_price": 14000,
+      "safe_profit": -8300,
+      "cash_profit": -5300,
       "grade": "D",
-      "buy_threshold": 2000,
-      "required_rise": 16800
+      "buy_threshold": 500,
+      "required_rise": 18300
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
