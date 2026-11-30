@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T10:58:20+09:00",
+  "checked_at": "2026-11-30T20:45:42+09:00",
   "products": {
     "iphone-17-256": {
       "jan": "4549995649154",
@@ -49,17 +49,17 @@
     "switch2-multilang": {
       "source": "yahoo",
       "jan": "4902370552683",
-      "name": "★任天堂 Nintendo Switch2 Multi-Language System 多言語版 BEE-S-KB6AA ブラック 任天堂スイッチ 本体 4902370552683",
-      "price": 96070,
-      "store": "ジェーシカモバイル",
-      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile/4902370552683.html",
+      "name": "★任天堂 Nintendo Switch2 Multi-Language System 多言語版 BEE-S-KB6AA ブラック 任天堂スイッチ 新品 本体 4902370552683",
+      "price": 95080,
+      "store": "ジェーシカモバイル2号店",
+      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4902370552683.html",
       "in_stock": true,
       "buyback_price": 81000,
-      "safe_profit": -18570,
-      "cash_profit": -15570,
+      "safe_profit": -17580,
+      "cash_profit": -14580,
       "grade": "D",
       "buy_threshold": 67500,
-      "required_rise": 28570
+      "required_rise": 27580
     },
     "ps5-slim-cfi-2000a01": {
       "source": "yahoo",
@@ -114,12 +114,12 @@
       "store": "太郎坊 Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/taroubou/pokemon-infernox.html",
       "in_stock": true,
-      "buyback_price": 14000,
-      "safe_profit": -8300,
-      "cash_profit": -5300,
+      "buyback_price": 13500,
+      "safe_profit": -8800,
+      "cash_profit": -5800,
       "grade": "D",
-      "buy_threshold": 500,
-      "required_rise": 18300
+      "buy_threshold": 0,
+      "required_rise": 18800
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",

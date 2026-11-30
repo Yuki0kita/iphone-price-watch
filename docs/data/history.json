@@ -25273,5 +25273,27 @@
     "ok": true,
     "retail_price": 18800,
     "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-11-30T20:45:42+09:00",
+    "product_id": "switch2-multilang",
+    "product_name": "Nintendo Switch 2 多言語版",
+    "price": 81000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 95080,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-11-30T20:45:42+09:00",
+    "product_id": "pokemon-inferno-x",
+    "product_name": "ポケモンカード MEGA インフェルノX BOX",
+    "price": 13500,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/tradeCards",
+    "ok": true,
+    "retail_price": 18800,
+    "retail_source": "yahoo"
   }
 ]
