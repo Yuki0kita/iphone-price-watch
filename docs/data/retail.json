@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T02:29:58+09:00",
+  "checked_at": "2026-12-04T04:34:51+09:00",
   "products": {
     "iphone-17-256": {
       "jan": "4549995649154",
@@ -20,16 +20,16 @@
       "source": "yahoo",
       "jan": "4549995649314",
       "name": "Apple iPhone 17 Pro Max 512GB シルバー[ラッピング不可]KW",
-      "price": 242979,
+      "price": 242119,
       "store": "測定の森Yahoo!ショッピング店",
       "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -18979,
-      "cash_profit": -15979,
+      "safe_profit": -18119,
+      "cash_profit": -15119,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 28979
+      "required_rise": 28119
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
@@ -69,12 +69,12 @@
       "store": "らいぶshop",
       "url": "https://store.shopping.yahoo.co.jp/light-hikari/4948872415934-y.html",
       "in_stock": true,
-      "buyback_price": 122500,
-      "safe_profit": -5070,
-      "cash_profit": -2070,
+      "buyback_price": 125700,
+      "safe_profit": -1870,
+      "cash_profit": 1130,
       "grade": "D",
-      "buy_threshold": 109000,
-      "required_rise": 15070
+      "buy_threshold": 112200,
+      "required_rise": 11870
     },
     "fujifilm-x100vi-black": {
       "source": "yahoo",
@@ -125,16 +125,16 @@
       "source": "yahoo",
       "jan": "0199291152984",
       "name": "『新品』ASUS ROG Xbox Ally X RC73XA-Z2E24G1T [ブラック]",
-      "price": 185487,
+      "price": 186789,
       "store": "ノア商社Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/noahshoping/0199291152984.html",
       "in_stock": true,
-      "buyback_price": 154500,
-      "safe_profit": -34487,
-      "cash_profit": -31487,
+      "buyback_price": 154700,
+      "safe_profit": -35589,
+      "cash_profit": -32589,
       "grade": "D",
-      "buy_threshold": 141000,
-      "required_rise": 44487
+      "buy_threshold": 141200,
+      "required_rise": 45589
     },
     "rtx-5080-asus-astral": {
       "source": "yahoo",
@@ -159,27 +159,27 @@
       "store": "BNT",
       "url": "https://store.shopping.yahoo.co.jp/bnt/g507t-16v3c.html",
       "in_stock": true,
-      "buyback_price": 156600,
-      "safe_profit": -94700,
-      "cash_profit": -91700,
+      "buyback_price": 157900,
+      "safe_profit": -93400,
+      "cash_profit": -90400,
       "grade": "D",
-      "buy_threshold": 143100,
-      "required_rise": 104700
+      "buy_threshold": 144400,
+      "required_rise": 103400
     },
     "rtx-5060ti-zotac-twin-edge": {
       "source": "yahoo",
       "jan": "4537694368810",
-      "name": "アスク ZOTAC GAMING GeForce RTX 5060 Ti 16GB Twin Edge OC ZT-B50620H-10M PCIExp",
-      "price": 171855,
-      "store": "お宝マーケットヤフー店",
-      "url": "https://store.shopping.yahoo.co.jp/ecjoyecj23/21754532.html",
+      "name": "ZOTAC GAMING GeForce RTX 5060 Ti 16GB Twin Edge OC グラフィックボード｜RTX5060Ti16GBTWOC/ZT-B50620H-10M",
+      "price": 174000,
+      "store": "shopooo by GMO",
+      "url": "https://store.shopping.yahoo.co.jp/itempost/1-pc4u-93648.html",
       "in_stock": true,
-      "buyback_price": 78800,
-      "safe_profit": -96555,
-      "cash_profit": -93555,
+      "buyback_price": 80100,
+      "safe_profit": -97400,
+      "cash_profit": -94400,
       "grade": "D",
-      "buy_threshold": 65300,
-      "required_rise": 106555
+      "buy_threshold": 66600,
+      "required_rise": 107400
     }
   }
 }
