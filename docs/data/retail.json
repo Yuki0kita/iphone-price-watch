@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T04:34:51+09:00",
+  "checked_at": "2026-12-04T19:17:09+09:00",
   "products": {
     "iphone-17-256": {
       "jan": "4549995649154",
@@ -50,16 +50,16 @@
       "source": "yahoo",
       "jan": "4902370552683",
       "name": "【ラッピング可】【即日発送】【新品】任天堂 Nintendo Switch 2 本体 Multi-Language System 多言語版 BEE-S-KB6AA ブラック",
-      "price": 95078,
+      "price": 94988,
       "store": "電子問屋",
       "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370552683.html",
       "in_stock": true,
       "buyback_price": 81000,
-      "safe_profit": -17578,
-      "cash_profit": -14578,
+      "safe_profit": -17488,
+      "cash_profit": -14488,
       "grade": "D",
       "buy_threshold": 67500,
-      "required_rise": 27578
+      "required_rise": 27488
     },
     "ps5-slim-cfi-2000a01": {
       "source": "yahoo",
@@ -69,12 +69,12 @@
       "store": "らいぶshop",
       "url": "https://store.shopping.yahoo.co.jp/light-hikari/4948872415934-y.html",
       "in_stock": true,
-      "buyback_price": 125700,
-      "safe_profit": -1870,
-      "cash_profit": 1130,
+      "buyback_price": 126000,
+      "safe_profit": -1570,
+      "cash_profit": 1430,
       "grade": "D",
-      "buy_threshold": 112200,
-      "required_rise": 11870
+      "buy_threshold": 112500,
+      "required_rise": 11570
     },
     "fujifilm-x100vi-black": {
       "source": "yahoo",
@@ -99,12 +99,12 @@
       "store": "カウカウSTORE",
       "url": "https://store.shopping.yahoo.co.jp/free-world/cardpack-o-024-18.html",
       "in_stock": true,
-      "buyback_price": 6500,
-      "safe_profit": -680,
-      "cash_profit": 2320,
+      "buyback_price": 7000,
+      "safe_profit": -180,
+      "cash_profit": 2820,
       "grade": "D",
-      "buy_threshold": -7000,
-      "required_rise": 10680
+      "buy_threshold": -6500,
+      "required_rise": 10180
     },
     "pokemon-inferno-x": {
       "source": "yahoo",
@@ -125,16 +125,16 @@
       "source": "yahoo",
       "jan": "0199291152984",
       "name": "『新品』ASUS ROG Xbox Ally X RC73XA-Z2E24G1T [ブラック]",
-      "price": 186789,
+      "price": 187219,
       "store": "ノア商社Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/noahshoping/0199291152984.html",
       "in_stock": true,
       "buyback_price": 154700,
-      "safe_profit": -35589,
-      "cash_profit": -32589,
+      "safe_profit": -36019,
+      "cash_profit": -33019,
       "grade": "D",
       "buy_threshold": 141200,
-      "required_rise": 45589
+      "required_rise": 46019
     },
     "rtx-5080-asus-astral": {
       "source": "yahoo",

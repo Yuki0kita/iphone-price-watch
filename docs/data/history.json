@@ -25881,5 +25881,49 @@
     "ok": true,
     "retail_price": 174000,
     "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-04T19:17:09+09:00",
+    "product_id": "switch2-multilang",
+    "product_name": "Nintendo Switch 2 多言語版",
+    "price": 81000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 94988,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-04T19:17:09+09:00",
+    "product_id": "ps5-slim-cfi-2000a01",
+    "product_name": "PlayStation 5 Slim Disc CFI-2000A01",
+    "price": 126000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 124070,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-04T19:17:09+09:00",
+    "product_id": "onepiece-op17",
+    "product_name": "ONE PIECE OP-17 世界最強の戦士 BOX",
+    "price": 7000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/tradeCards",
+    "ok": true,
+    "retail_price": 3680,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-04T19:17:09+09:00",
+    "product_id": "rog-xbox-ally-x-1tb",
+    "product_name": "ASUS ROG Xbox Ally X 1TB ブラック",
+    "price": 154700,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 187219,
+    "retail_source": "yahoo"
   }
 ]
