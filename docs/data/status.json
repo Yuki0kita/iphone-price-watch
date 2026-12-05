@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-05T21:07:40+09:00",
+  "checked_at": "2026-12-06T05:37:34+09:00",
   "products_checked": 21,
   "records_changed": true,
-  "alerts": 1,
+  "alerts": 2,
   "email_sent": false,
   "errors": [
     {
@@ -56,7 +56,7 @@
       "note": "この実行環境からのアクセスが拒否されました（HTTP 403）。"
     }
   ],
-  "market_checked_at": "2026-12-05T21:07:40+09:00",
+  "market_checked_at": "2026-12-06T05:37:34+09:00",
   "products": [
     {
       "id": "iphone-17-256",
