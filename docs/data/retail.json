@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T04:44:42+09:00",
+  "checked_at": "2026-12-05T11:28:51+09:00",
   "products": {
     "iphone-17-256": {
       "jan": "4549995649154",
@@ -49,17 +49,17 @@
     "switch2-multilang": {
       "source": "yahoo",
       "jan": "4902370552683",
-      "name": "【ラッピング可】【即日発送】【新品】任天堂 Nintendo Switch 2 本体 Multi-Language System 多言語版 BEE-S-KB6AA ブラック",
-      "price": 94988,
-      "store": "電子問屋",
-      "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370552683.html",
+      "name": "【新品・箱訳あり】Nintendo Switch 2 多言語対応版 BEE-S-KB6AA【日曜日以外即日発送】【送料無料】",
+      "price": 94990,
+      "store": "モバイル販売",
+      "url": "https://store.shopping.yahoo.co.jp/kaikyou/w902370552683.html",
       "in_stock": true,
       "buyback_price": 81000,
-      "safe_profit": -17488,
-      "cash_profit": -14488,
+      "safe_profit": -17490,
+      "cash_profit": -14490,
       "grade": "D",
       "buy_threshold": 67500,
-      "required_rise": 27488
+      "required_rise": 27490
     },
     "ps5-slim-cfi-2000a01": {
       "source": "yahoo",
@@ -125,16 +125,16 @@
       "source": "yahoo",
       "jan": "0199291152984",
       "name": "『新品』ASUS ROG Xbox Ally X RC73XA-Z2E24G1T [ブラック]",
-      "price": 187219,
+      "price": 185396,
       "store": "ノア商社Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/noahshoping/0199291152984.html",
       "in_stock": true,
       "buyback_price": 154700,
-      "safe_profit": -36019,
-      "cash_profit": -33019,
+      "safe_profit": -34196,
+      "cash_profit": -31196,
       "grade": "D",
       "buy_threshold": 141200,
-      "required_rise": 46019
+      "required_rise": 44196
     },
     "rtx-5080-asus-astral": {
       "source": "yahoo",
@@ -159,27 +159,27 @@
       "store": "BNT",
       "url": "https://store.shopping.yahoo.co.jp/bnt/g507t-16v3c.html",
       "in_stock": true,
-      "buyback_price": 157900,
-      "safe_profit": -93400,
-      "cash_profit": -90400,
+      "buyback_price": 159200,
+      "safe_profit": -92100,
+      "cash_profit": -89100,
       "grade": "D",
-      "buy_threshold": 144400,
-      "required_rise": 103400
+      "buy_threshold": 145700,
+      "required_rise": 102100
     },
     "rtx-5060ti-zotac-twin-edge": {
       "source": "yahoo",
       "jan": "4537694368810",
-      "name": "ZOTAC GAMING GeForce RTX 5060 Ti 16GB Twin Edge OC グラフィックボード｜RTX5060Ti16GBTWOC/ZT-B50620H-10M",
-      "price": 174000,
-      "store": "shopooo by GMO",
-      "url": "https://store.shopping.yahoo.co.jp/itempost/1-pc4u-93648.html",
+      "name": "アスク ZOTAC GAMING GeForce RTX 5060 Ti 16GB Twin Edge OC ZT-B50620H-10M PCIExp",
+      "price": 171855,
+      "store": "お宝マーケットヤフー店",
+      "url": "https://store.shopping.yahoo.co.jp/ecjoyecj23/21754532.html",
       "in_stock": true,
       "buyback_price": 80100,
-      "safe_profit": -97400,
-      "cash_profit": -94400,
+      "safe_profit": -95255,
+      "cash_profit": -92255,
       "grade": "D",
       "buy_threshold": 66600,
-      "required_rise": 107400
+      "required_rise": 105255
     }
   }
 }

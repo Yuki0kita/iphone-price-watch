@@ -26066,5 +26066,60 @@
     "ok": true,
     "retail_price": 174000,
     "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-05T11:28:51+09:00",
+    "product_id": "iphone-17-pro-max-512",
+    "product_name": "iPhone 17 Pro Max 512GB",
+    "price": 220000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/productDetail/1371/1927",
+    "ok": true,
+    "retail_price": 242119,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-05T11:28:51+09:00",
+    "product_id": "switch2-multilang",
+    "product_name": "Nintendo Switch 2 多言語版",
+    "price": 81000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 94990,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-05T11:28:51+09:00",
+    "product_id": "rog-xbox-ally-x-1tb",
+    "product_name": "ASUS ROG Xbox Ally X 1TB ブラック",
+    "price": 154700,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 185396,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-05T11:28:51+09:00",
+    "product_id": "rtx-5070ti-msi-ventus-3x",
+    "product_name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC",
+    "price": 159200,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 247800,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-05T11:28:51+09:00",
+    "product_id": "rtx-5060ti-zotac-twin-edge",
+    "product_name": "ZOTAC GAMING RTX 5060 Ti 16GB Twin Edge OC",
+    "price": 80100,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 171855,
+    "retail_source": "yahoo"
   }
 ]
