@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T11:37:10+09:00",
+  "checked_at": "2026-12-07T22:41:28+09:00",
   "products": {
     "iphone-17-256": {
       "jan": "4549995649154",
@@ -19,10 +19,10 @@
     "iphone-17-pro-max-512": {
       "source": "yahoo",
       "jan": "4549995649314",
-      "name": "iPhone17 Pro Max 512GB シルバー MFYC4J/A SIMフリー 新品・未使用 本体 5047",
+      "name": "iPhone17 Pro Max 512GB シルバー MFYC4J/A SIMフリー 新品・未使用 判定○品 本体 3525",
       "price": 236980,
       "store": "モバステ",
-      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17promax512gb-s-s-5047.html",
+      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17promax512gb-s-s-3525.html",
       "in_stock": true,
       "buyback_price": 227500,
       "safe_profit": -12980,
@@ -34,17 +34,17 @@
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "★Apple国内版SIMフリー iPhone17Pro 256GB シルバー MG854J/A A3522 新品未開封 本体 eSIM専用端末♪高質ガラスフィルムと透明ケースプレゼント",
-      "price": 201580,
-      "store": "ジェーシカモバイル2号店",
-      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995648294.html",
+      "name": "★アップル / APPLE iPhone 17 Pro 256GB SIMフリー MG854J/A [シルバー] (SIMフリー)【スマートフォン】【送料無料】",
+      "price": 199580,
+      "store": "ディーライズ2号",
+      "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000922438.html",
       "in_stock": true,
       "buyback_price": 182500,
-      "safe_profit": -22580,
-      "cash_profit": -19580,
+      "safe_profit": -20580,
+      "cash_profit": -17580,
       "grade": "D",
       "buy_threshold": 169000,
-      "required_rise": 32580
+      "required_rise": 30580
     },
     "switch2-multilang": {
       "source": "yahoo",
@@ -54,26 +54,26 @@
       "store": "おやま質店ヤフーショップ",
       "url": "https://store.shopping.yahoo.co.jp/oyama/bee-s-kb6aa.html",
       "in_stock": true,
-      "buyback_price": 81000,
-      "safe_profit": -16000,
-      "cash_profit": -13000,
+      "buyback_price": 81500,
+      "safe_profit": -15500,
+      "cash_profit": -12500,
       "grade": "D",
-      "buy_threshold": 67500,
-      "required_rise": 26000
+      "buy_threshold": 68000,
+      "required_rise": 25500
     },
     "ps5-slim-cfi-2000a01": {
       "source": "yahoo",
       "jan": "4948872415934",
-      "name": "「訳あり品-外装箱傷あり」新品 プレイステーション5 Slimモデル CFI-2000A01　※量販店舗印付の場合があります、商品情報ご覧ください。",
-      "price": 124070,
-      "store": "らいぶshop",
-      "url": "https://store.shopping.yahoo.co.jp/light-hikari/4948872415934-y.html",
+      "name": "【アウトレット 展示品・化粧箱破損品】★SIE プレイステーション5 CFI-2000A01 [1TB]【送料無料】",
+      "price": 125070,
+      "store": "ディーライズ2号",
+      "url": "https://store.shopping.yahoo.co.jp/d-rise2/p700000023748.html",
       "in_stock": true,
-      "buyback_price": 126500,
+      "buyback_price": 127500,
       "safe_profit": -1070,
       "cash_profit": 1930,
       "grade": "D",
-      "buy_threshold": 113000,
+      "buy_threshold": 114000,
       "required_rise": 11070
     },
     "fujifilm-x100vi-black": {
@@ -109,17 +109,17 @@
     "pokemon-inferno-x": {
       "source": "yahoo",
       "jan": "4521329431529",
-      "name": "(シュリンクなしBOX ペリペリ付き) ポケモンカードゲーム MEGA 拡張パック インフェルノX　1BOX",
-      "price": 18490,
-      "store": "太郎坊 Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/taroubou/pokemon-infernox.html",
+      "name": "【シュリンク付き未開封】【新品】ポケモンカードゲーム インフェルノX BOX 拡張パック ポケカ ボックス",
+      "price": 18300,
+      "store": "HUMA-i JAPAN",
+      "url": "https://store.shopping.yahoo.co.jp/humaijapan/ynj-iap2500003293.html",
       "in_stock": true,
       "buyback_price": 12500,
-      "safe_profit": -9490,
-      "cash_profit": -6490,
+      "safe_profit": -9300,
+      "cash_profit": -6300,
       "grade": "D",
       "buy_threshold": -1000,
-      "required_rise": 19490
+      "required_rise": 19300
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
