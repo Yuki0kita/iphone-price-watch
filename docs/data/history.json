@@ -26436,5 +26436,38 @@
     "ok": true,
     "retail_price": 171855,
     "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-07T11:37:10+09:00",
+    "product_id": "ps5-slim-cfi-2000a01",
+    "product_name": "PlayStation 5 Slim Disc CFI-2000A01",
+    "price": 126500,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 124070,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-07T11:37:10+09:00",
+    "product_id": "rtx-5070ti-msi-ventus-3x",
+    "product_name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC",
+    "price": 160200,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 247800,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-07T11:37:10+09:00",
+    "product_id": "rtx-5060ti-zotac-twin-edge",
+    "product_name": "ZOTAC GAMING RTX 5060 Ti 16GB Twin Edge OC",
+    "price": 81400,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 174000,
+    "retail_source": "yahoo"
   }
 ]

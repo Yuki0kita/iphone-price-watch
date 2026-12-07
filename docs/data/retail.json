@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T05:38:38+09:00",
+  "checked_at": "2026-12-07T11:37:10+09:00",
   "products": {
     "iphone-17-256": {
       "jan": "4549995649154",
@@ -64,17 +64,17 @@
     "ps5-slim-cfi-2000a01": {
       "source": "yahoo",
       "jan": "4948872415934",
-      "name": "【アウトレット 展示品・化粧箱破損品】★SIE プレイステーション5 CFI-2000A01 [1TB]【送料無料】",
-      "price": 125070,
-      "store": "ディーライズ2号",
-      "url": "https://store.shopping.yahoo.co.jp/d-rise2/p700000023748.html",
+      "name": "「訳あり品-外装箱傷あり」新品 プレイステーション5 Slimモデル CFI-2000A01　※量販店舗印付の場合があります、商品情報ご覧ください。",
+      "price": 124070,
+      "store": "らいぶshop",
+      "url": "https://store.shopping.yahoo.co.jp/light-hikari/4948872415934-y.html",
       "in_stock": true,
-      "buyback_price": 126400,
-      "safe_profit": -2170,
-      "cash_profit": 830,
+      "buyback_price": 126500,
+      "safe_profit": -1070,
+      "cash_profit": 1930,
       "grade": "D",
-      "buy_threshold": 112900,
-      "required_rise": 12170
+      "buy_threshold": 113000,
+      "required_rise": 11070
     },
     "fujifilm-x100vi-black": {
       "source": "yahoo",
@@ -159,27 +159,27 @@
       "store": "BNT",
       "url": "https://store.shopping.yahoo.co.jp/bnt/g507t-16v3c.html",
       "in_stock": true,
-      "buyback_price": 159200,
-      "safe_profit": -92100,
-      "cash_profit": -89100,
+      "buyback_price": 160200,
+      "safe_profit": -91100,
+      "cash_profit": -88100,
       "grade": "D",
-      "buy_threshold": 145700,
-      "required_rise": 102100
+      "buy_threshold": 146700,
+      "required_rise": 101100
     },
     "rtx-5060ti-zotac-twin-edge": {
       "source": "yahoo",
       "jan": "4537694368810",
-      "name": "アスク ZOTAC GAMING GeForce RTX 5060 Ti 16GB Twin Edge OC ZT-B50620H-10M PCIExp",
-      "price": 171855,
-      "store": "お宝マーケットヤフー店",
-      "url": "https://store.shopping.yahoo.co.jp/ecjoyecj23/21754532.html",
+      "name": "ZOTAC GAMING GeForce RTX 5060 Ti 16GB Twin Edge OC グラフィックボード｜RTX5060Ti16GBTWOC/ZT-B50620H-10M",
+      "price": 174000,
+      "store": "shopooo by GMO",
+      "url": "https://store.shopping.yahoo.co.jp/itempost/1-pc4u-93648.html",
       "in_stock": true,
-      "buyback_price": 80100,
-      "safe_profit": -95255,
-      "cash_profit": -92255,
+      "buyback_price": 81400,
+      "safe_profit": -96100,
+      "cash_profit": -93100,
       "grade": "D",
-      "buy_threshold": 66600,
-      "required_rise": 105255
+      "buy_threshold": 67900,
+      "required_rise": 106100
     }
   }
 }
