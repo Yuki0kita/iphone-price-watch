@@ -1,10 +1,15 @@
 {
-  "checked_at": "2026-12-09T10:53:58+09:00",
+  "checked_at": "2026-12-09T23:59:24+09:00",
   "products_checked": 21,
   "records_changed": true,
-  "alerts": 1,
+  "alerts": 5,
   "email_sent": false,
   "errors": [
+    {
+      "source": "apple",
+      "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-17",
+      "error": "購入ページから価格を読み取れませんでした。ページ構造が変わった可能性があります。"
+    },
     {
       "source": "apple",
       "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-17-pro",
@@ -24,11 +29,6 @@
       "product_id": "mac-mini-m4-512",
       "name": "Mac mini M4 MU9E3J/A 16GB 512GB",
       "error": "JAN 4549995437164 の商品が一覧に見つかりませんでした。取得できたJAN: []"
-    },
-    {
-      "product_id": "rtx-5090-msi-ventus-3x",
-      "name": "MSI GeForce RTX 5090 32G VENTUS 3X OC",
-      "error": "「新品」の価格が想定範囲外です: 1102000（1,000〜1,000,000円を想定）"
     },
     {
       "product_id": "rtx-5070-gigabyte-aorus",
@@ -56,7 +56,7 @@
       "note": "この実行環境からのアクセスが拒否されました（HTTP 403）。"
     }
   ],
-  "market_checked_at": "2026-12-09T10:53:58+09:00",
+  "market_checked_at": "2026-12-09T23:59:24+09:00",
   "products": [
     {
       "id": "iphone-17-256",
