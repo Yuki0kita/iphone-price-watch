@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T14:44:32+09:00",
+  "checked_at": "2026-12-11T07:57:45+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -69,12 +69,12 @@
       "store": "ディーライズ2号",
       "url": "https://store.shopping.yahoo.co.jp/d-rise2/p700000023748.html",
       "in_stock": true,
-      "buyback_price": 130200,
-      "safe_profit": 1630,
-      "cash_profit": 4630,
+      "buyback_price": 130300,
+      "safe_profit": 1730,
+      "cash_profit": 4730,
       "grade": "D",
-      "buy_threshold": 116700,
-      "required_rise": 8370
+      "buy_threshold": 116800,
+      "required_rise": 8270
     },
     "fujifilm-x100vi-black": {
       "source": "yahoo",
@@ -99,27 +99,27 @@
       "store": "コルグオンラインストア",
       "url": "https://store.shopping.yahoo.co.jp/korugu/1-3600-20261022-02.html",
       "in_stock": true,
-      "buyback_price": 7800,
-      "safe_profit": 320,
-      "cash_profit": 3320,
+      "buyback_price": 7700,
+      "safe_profit": 220,
+      "cash_profit": 3220,
       "grade": "D",
-      "buy_threshold": -5700,
-      "required_rise": 9680
+      "buy_threshold": -5800,
+      "required_rise": 9780
     },
     "pokemon-inferno-x": {
       "source": "yahoo",
       "jan": "4521329431529",
-      "name": "【シュリンク付き未開封】【新品】ポケモンカードゲーム インフェルノX BOX 拡張パック ポケカ ボックス",
-      "price": 18300,
-      "store": "HUMA-i JAPAN",
-      "url": "https://store.shopping.yahoo.co.jp/humaijapan/ynj-iap2500003293.html",
+      "name": "(シュリンクなしBOX ペリペリ付き) ポケモンカードゲーム MEGA 拡張パック インフェルノX　1BOX",
+      "price": 18280,
+      "store": "太郎坊 Yahoo!店",
+      "url": "https://store.shopping.yahoo.co.jp/taroubou/pokemon-infernox.html",
       "in_stock": true,
       "buyback_price": 13500,
-      "safe_profit": -8300,
-      "cash_profit": -5300,
+      "safe_profit": -8280,
+      "cash_profit": -5280,
       "grade": "D",
       "buy_threshold": 0,
-      "required_rise": 18300
+      "required_rise": 18280
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
