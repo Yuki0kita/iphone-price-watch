@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-11T07:57:45+09:00",
+  "checked_at": "2026-12-11T21:04:05+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
       "jan": "4549995649154",
-      "name": "★【開封済】新品 未使用 Apple SIMフリーiPhone17 256GB ブラック  MG674J/A A3519 本体  eSIM専用端末♪ガラスフィルムと透明ケースプレゼント",
-      "price": 149800,
-      "store": "ジェーシカモバイル2号店",
-      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995649155.html",
+      "name": "iPhone17 256GB ブラック MG674J/A SIMフリー 新品・未使用 本体 0227",
+      "price": 152980,
+      "store": "モバステ",
+      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17256gb-k-s-0227.html",
       "in_stock": true,
       "buyback_price": 140000,
-      "safe_profit": -13300,
-      "cash_profit": -10300,
+      "safe_profit": -16480,
+      "cash_profit": -13480,
       "grade": "D",
       "buy_threshold": 126500,
-      "required_rise": 23300
+      "required_rise": 26480
     },
     "iphone-17-pro-max-512": {
       "source": "yahoo",
@@ -69,12 +69,12 @@
       "store": "ディーライズ2号",
       "url": "https://store.shopping.yahoo.co.jp/d-rise2/p700000023748.html",
       "in_stock": true,
-      "buyback_price": 130300,
-      "safe_profit": 1730,
-      "cash_profit": 4730,
+      "buyback_price": 131700,
+      "safe_profit": 3130,
+      "cash_profit": 6130,
       "grade": "D",
-      "buy_threshold": 116800,
-      "required_rise": 8270
+      "buy_threshold": 118200,
+      "required_rise": 6870
     },
     "fujifilm-x100vi-black": {
       "source": "yahoo",
