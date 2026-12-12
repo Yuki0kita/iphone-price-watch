@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-11T21:04:05+09:00",
+  "checked_at": "2026-12-12T14:55:26+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
       "jan": "4549995649154",
-      "name": "iPhone17 256GB ブラック MG674J/A SIMフリー 新品・未使用 本体 0227",
+      "name": "iPhone17 256GB ブラック MG674J/A SIMフリー 新品・未使用 本体 7040",
       "price": 152980,
       "store": "モバステ",
-      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17256gb-k-s-0227.html",
+      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17256gb-k-s-7040.html",
       "in_stock": true,
-      "buyback_price": 140000,
-      "safe_profit": -16480,
-      "cash_profit": -13480,
+      "buyback_price": 141000,
+      "safe_profit": -15480,
+      "cash_profit": -12480,
       "grade": "D",
-      "buy_threshold": 126500,
-      "required_rise": 26480
+      "buy_threshold": 127500,
+      "required_rise": 25480
     },
     "iphone-17-pro-max-512": {
       "source": "yahoo",
@@ -114,27 +114,27 @@
       "store": "太郎坊 Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/taroubou/pokemon-infernox.html",
       "in_stock": true,
-      "buyback_price": 13500,
-      "safe_profit": -8280,
-      "cash_profit": -5280,
+      "buyback_price": 14000,
+      "safe_profit": -7780,
+      "cash_profit": -4780,
       "grade": "D",
-      "buy_threshold": 0,
-      "required_rise": 18280
+      "buy_threshold": 500,
+      "required_rise": 17780
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
       "jan": "0199291152984",
       "name": "『新品』ASUS ROG Xbox Ally X RC73XA-Z2E24G1T [ブラック]",
-      "price": 187007,
+      "price": 187219,
       "store": "ノア商社Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/noahshoping/0199291152984.html",
       "in_stock": true,
       "buyback_price": 154700,
-      "safe_profit": -35807,
-      "cash_profit": -32807,
+      "safe_profit": -36019,
+      "cash_profit": -33019,
       "grade": "D",
       "buy_threshold": 141200,
-      "required_rise": 45807
+      "required_rise": 46019
     },
     "rtx-5080-asus-astral": {
       "source": "yahoo",
