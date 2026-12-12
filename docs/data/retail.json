@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-12T14:55:26+09:00",
+  "checked_at": "2026-12-13T07:21:25+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
       "jan": "4549995649154",
-      "name": "iPhone17 256GB ブラック MG674J/A SIMフリー 新品・未使用 本体 7040",
-      "price": 152980,
-      "store": "モバステ",
-      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17256gb-k-s-7040.html",
+      "name": "★【開封済】新品 未使用 Apple SIMフリーiPhone17 256GB ブラック  MG674J/A A3519 本体  eSIM専用端末♪ガラスフィルムと透明ケースプレゼント",
+      "price": 149800,
+      "store": "ジェーシカモバイル2号店",
+      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995649155.html",
       "in_stock": true,
       "buyback_price": 141000,
-      "safe_profit": -15480,
-      "cash_profit": -12480,
+      "safe_profit": -12300,
+      "cash_profit": -9300,
       "grade": "D",
       "buy_threshold": 127500,
-      "required_rise": 25480
+      "required_rise": 22300
     },
     "iphone-17-pro-max-512": {
       "source": "yahoo",
@@ -49,17 +49,17 @@
     "switch2-multilang": {
       "source": "yahoo",
       "jan": "4902370552683",
-      "name": "Nintendo Switch 2(多言語対応）ニンテンドースイッチ２",
-      "price": 93500,
-      "store": "おやま質店ヤフーショップ",
-      "url": "https://store.shopping.yahoo.co.jp/oyama/bee-s-kb6aa.html",
+      "name": "★任天堂 Nintendo Switch2 Multi-Language System 多言語版 BEE-S-KB6AA ブラック 任天堂スイッチ 新品 本体 4902370552683",
+      "price": 93450,
+      "store": "ジェーシカモバイル2号店",
+      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4902370552683.html",
       "in_stock": true,
       "buyback_price": 81000,
-      "safe_profit": -16000,
-      "cash_profit": -13000,
+      "safe_profit": -15950,
+      "cash_profit": -12950,
       "grade": "D",
       "buy_threshold": 67500,
-      "required_rise": 26000
+      "required_rise": 25950
     },
     "ps5-slim-cfi-2000a01": {
       "source": "yahoo",
@@ -99,12 +99,12 @@
       "store": "コルグオンラインストア",
       "url": "https://store.shopping.yahoo.co.jp/korugu/1-3600-20261022-02.html",
       "in_stock": true,
-      "buyback_price": 7700,
-      "safe_profit": 220,
-      "cash_profit": 3220,
+      "buyback_price": 7800,
+      "safe_profit": 320,
+      "cash_profit": 3320,
       "grade": "D",
-      "buy_threshold": -5800,
-      "required_rise": 9780
+      "buy_threshold": -5700,
+      "required_rise": 9680
     },
     "pokemon-inferno-x": {
       "source": "yahoo",
