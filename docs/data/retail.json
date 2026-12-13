@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-13T07:21:25+09:00",
+  "checked_at": "2026-12-13T19:00:58+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
       "jan": "4549995649154",
-      "name": "★【開封済】新品 未使用 Apple SIMフリーiPhone17 256GB ブラック  MG674J/A A3519 本体  eSIM専用端末♪ガラスフィルムと透明ケースプレゼント",
-      "price": 149800,
-      "store": "ジェーシカモバイル2号店",
-      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995649155.html",
+      "name": "iPhone17 256GB ブラック MG674J/A SIMフリー 新品・未使用 本体 4394",
+      "price": 154980,
+      "store": "モバステ",
+      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17256gb-k-s-4394.html",
       "in_stock": true,
       "buyback_price": 141000,
-      "safe_profit": -12300,
-      "cash_profit": -9300,
+      "safe_profit": -17480,
+      "cash_profit": -14480,
       "grade": "D",
       "buy_threshold": 127500,
-      "required_rise": 22300
+      "required_rise": 27480
     },
     "iphone-17-pro-max-512": {
       "source": "yahoo",
@@ -34,17 +34,17 @@
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "★Apple国内版SIMフリー iPhone17Pro 256GB シルバー MG854J/A A3522 新品未開封 本体 eSIM専用端末♪高質ガラスフィルムと透明ケースプレゼント",
-      "price": 201580,
-      "store": "ジェーシカモバイル2号店",
-      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995648294.html",
+      "name": "Apple iPhone 17 Pro 256GB シルバー[ラッピング可]",
+      "price": 200000,
+      "store": "測定の森Yahoo!ショッピング店",
+      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
       "in_stock": true,
       "buyback_price": 182500,
-      "safe_profit": -22580,
-      "cash_profit": -19580,
+      "safe_profit": -21000,
+      "cash_profit": -18000,
       "grade": "D",
       "buy_threshold": 169000,
-      "required_rise": 32580
+      "required_rise": 31000
     },
     "switch2-multilang": {
       "source": "yahoo",
