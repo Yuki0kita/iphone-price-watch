@@ -27806,5 +27806,49 @@
     "ok": true,
     "retail_price": 174513,
     "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-15T23:03:03+09:00",
+    "product_id": "iphone-17-pro-max-512",
+    "product_name": "iPhone 17 Pro Max 512GB",
+    "price": 220000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/productDetail/1371/1927",
+    "ok": true,
+    "retail_price": 239738,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-15T23:03:03+09:00",
+    "product_id": "iphone-17-pro-256",
+    "product_name": "iPhone 17 Pro 256GB",
+    "price": 184000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/productDetail/1374/1936",
+    "ok": true,
+    "retail_price": 201400,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-15T23:03:03+09:00",
+    "product_id": "switch2-multilang",
+    "product_name": "Nintendo Switch 2 多言語版",
+    "price": 80000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 93300,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-15T23:03:03+09:00",
+    "product_id": "ps5-slim-cfi-2000a01",
+    "product_name": "PlayStation 5 Slim Disc CFI-2000A01",
+    "price": 134200,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 125070,
+    "retail_source": "yahoo"
   }
 ]
