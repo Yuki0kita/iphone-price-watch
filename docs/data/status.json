@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-15T23:03:03+09:00",
+  "checked_at": "2026-12-16T15:59:37+09:00",
   "products_checked": 21,
   "records_changed": true,
-  "alerts": 4,
+  "alerts": 5,
   "email_sent": false,
   "errors": [
     {
@@ -33,7 +33,7 @@
     {
       "product_id": "rtx-5090-msi-ventus-3x",
       "name": "MSI GeForce RTX 5090 32G VENTUS 3X OC",
-      "error": "「新品」の価格が想定範囲外です: 1012000（1,000〜1,000,000円を想定）"
+      "error": "「新品」の価格が想定範囲外です: 1042500（1,000〜1,000,000円を想定）"
     },
     {
       "product_id": "rtx-5070-gigabyte-aorus",
@@ -61,7 +61,7 @@
       "note": "この実行環境からのアクセスが拒否されました（HTTP 403）。"
     }
   ],
-  "market_checked_at": "2026-12-15T23:03:03+09:00",
+  "market_checked_at": "2026-12-16T15:59:37+09:00",
   "products": [
     {
       "id": "iphone-17-256",

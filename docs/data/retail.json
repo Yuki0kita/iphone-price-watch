@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T23:03:03+09:00",
+  "checked_at": "2026-12-16T15:59:37+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -19,17 +19,17 @@
     "iphone-17-pro-max-512": {
       "source": "yahoo",
       "jan": "4549995649314",
-      "name": "新品未開封 Apple iPhone 17 Promax 512GB シルバー MFYC4J/A SIMロック解除済 SIMフリー4549995649314m",
-      "price": 239738,
-      "store": "KizunaStore",
-      "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995649314m.html",
+      "name": "アップル iPhone 17 Pro Max 512GB SIMフリー シルバー Apple A19 Pro MFYC4J/A 内蔵メモリ：512GB 6.9インチ スマホ アイフォン 4K 5G GPS iOS26 MFYC4JA",
+      "price": 231000,
+      "store": "アキバ流通",
+      "url": "https://store.shopping.yahoo.co.jp/akiba-ryutsu/249394.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -15738,
-      "cash_profit": -12738,
+      "safe_profit": -7000,
+      "cash_profit": -4000,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 25738
+      "required_rise": 17000
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
@@ -69,12 +69,12 @@
       "store": "ディーライズ2号",
       "url": "https://store.shopping.yahoo.co.jp/d-rise2/p700000023748.html",
       "in_stock": true,
-      "buyback_price": 134200,
-      "safe_profit": 5630,
-      "cash_profit": 8630,
+      "buyback_price": 134500,
+      "safe_profit": 5930,
+      "cash_profit": 8930,
       "grade": "D",
-      "buy_threshold": 120700,
-      "required_rise": 4370
+      "buy_threshold": 121000,
+      "required_rise": 4070
     },
     "fujifilm-x100vi-black": {
       "source": "yahoo",
@@ -159,12 +159,12 @@
       "store": "BNT",
       "url": "https://store.shopping.yahoo.co.jp/bnt/g507t-16v3c.html",
       "in_stock": true,
-      "buyback_price": 163800,
-      "safe_profit": -87500,
-      "cash_profit": -84500,
+      "buyback_price": 164100,
+      "safe_profit": -87200,
+      "cash_profit": -84200,
       "grade": "D",
-      "buy_threshold": 150300,
-      "required_rise": 97500
+      "buy_threshold": 150600,
+      "required_rise": 97200
     },
     "rtx-5060ti-zotac-twin-edge": {
       "source": "yahoo",
@@ -174,12 +174,12 @@
       "store": "お宝マーケットヤフー店",
       "url": "https://store.shopping.yahoo.co.jp/ecjoyecj23/21754532.html",
       "in_stock": true,
-      "buyback_price": 85000,
-      "safe_profit": -93013,
-      "cash_profit": -90013,
+      "buyback_price": 86300,
+      "safe_profit": -91713,
+      "cash_profit": -88713,
       "grade": "D",
-      "buy_threshold": 71500,
-      "required_rise": 103013
+      "buy_threshold": 72800,
+      "required_rise": 101713
     }
   }
 }
