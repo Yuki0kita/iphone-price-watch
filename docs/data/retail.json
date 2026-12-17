@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T22:19:14+09:00",
+  "checked_at": "2026-12-18T04:04:50+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -19,32 +19,32 @@
     "iphone-17-pro-max-512": {
       "source": "yahoo",
       "jan": "4549995649314",
-      "name": "アップル iPhone 17 Pro Max 512GB SIMフリー シルバー Apple A19 Pro MFYC4J/A 内蔵メモリ：512GB 6.9インチ スマホ アイフォン 4K 5G GPS iOS26 MFYC4JA",
-      "price": 231000,
-      "store": "アキバ流通",
-      "url": "https://store.shopping.yahoo.co.jp/akiba-ryutsu/249394.html",
+      "name": "Apple iPhone 17 Pro Max 512GB シルバー[ラッピング不可]KW",
+      "price": 236887,
+      "store": "測定の森Yahoo!ショッピング店",
+      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -7000,
-      "cash_profit": -4000,
+      "safe_profit": -12887,
+      "cash_profit": -9887,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 17000
+      "required_rise": 22887
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "【新品未開封】Appleストア版 iPhone 17 Pro 256GB シルバー SIMフリー アップル 国内正規品",
-      "price": 201400,
-      "store": "家電のオアシス 大阪店",
-      "url": "https://store.shopping.yahoo.co.jp/kaden-oasis/4549995648294.html",
+      "name": "iPhone17 Pro 256GB シルバー MG854J/A SIMフリー 新品・未使用 本体 8297",
+      "price": 202980,
+      "store": "モバステ",
+      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17pro256gb-s-s-8297.html",
       "in_stock": true,
       "buyback_price": 184000,
-      "safe_profit": -20900,
-      "cash_profit": -17900,
+      "safe_profit": -22480,
+      "cash_profit": -19480,
       "grade": "D",
       "buy_threshold": 170500,
-      "required_rise": 30900
+      "required_rise": 32480
     },
     "switch2-multilang": {
       "source": "yahoo",
