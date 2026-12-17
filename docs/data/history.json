@@ -28198,5 +28198,16 @@
     "ok": true,
     "retail_price": 174513,
     "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-17T22:19:14+09:00",
+    "product_id": "pokemon-inferno-x",
+    "product_name": "ポケモンカード MEGA インフェルノX BOX",
+    "price": 13800,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/tradeCards",
+    "ok": true,
+    "retail_price": 18000,
+    "retail_source": "yahoo"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T15:06:57+09:00",
+  "checked_at": "2026-12-17T22:19:14+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -109,25 +109,25 @@
     "pokemon-inferno-x": {
       "source": "yahoo",
       "jan": "4521329431529",
-      "name": "(シュリンクなしBOX ペリペリ付き) ポケモンカードゲーム MEGA 拡張パック インフェルノX　1BOX",
-      "price": 18280,
-      "store": "太郎坊 Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/taroubou/pokemon-infernox.html",
+      "name": "最安 即納【シュリンク付き 新品未開封】ポケモンカードゲーム MEGA 拡張パック インフェルノX BOX ボックス ポケモン 2025/9/26 送料無料",
+      "price": 18000,
+      "store": "オンラインショップ ミヤビ",
+      "url": "https://store.shopping.yahoo.co.jp/yosabei/4521329431529.html",
       "in_stock": true,
       "buyback_price": 13800,
-      "safe_profit": -7980,
-      "cash_profit": -4980,
+      "safe_profit": -7700,
+      "cash_profit": -4700,
       "grade": "D",
       "buy_threshold": 300,
-      "required_rise": 17980
+      "required_rise": 17700
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
       "jan": "0199291152984",
       "name": "RC73XA-Z2E24G1T ASUS ROG Xbox Ally X Windows 11 Home 〜10.9型（インチ）...",
       "price": 187972,
-      "store": "HJN ヤフー店",
-      "url": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21840609.html",
+      "store": "ECJOY!",
+      "url": "https://store.shopping.yahoo.co.jp/ecj/21840609.html",
       "in_stock": true,
       "buyback_price": 154700,
       "safe_profit": -36772,
