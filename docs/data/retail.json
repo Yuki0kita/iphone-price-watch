@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T18:45:59+09:00",
+  "checked_at": "2026-12-19T01:19:19+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -19,32 +19,32 @@
     "iphone-17-pro-max-512": {
       "source": "yahoo",
       "jan": "4549995649314",
-      "name": "Apple iPhone 17 Pro Max 512GB シルバー[ラッピング不可]KW",
-      "price": 236887,
-      "store": "測定の森Yahoo!ショッピング店",
-      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
+      "name": "新品未開封 Apple iPhone 17 Promax 512GB シルバー MFYC4J/A SIMロック解除済 SIMフリー4549995649314m",
+      "price": 241859,
+      "store": "KizunaStore",
+      "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995649314m.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -12887,
-      "cash_profit": -9887,
+      "safe_profit": -17859,
+      "cash_profit": -14859,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 22887
+      "required_rise": 27859
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "【新品未開封】Appleストア版 iPhone 17 Pro 256GB シルバー SIMフリー アップル 国内正規品",
-      "price": 211000,
-      "store": "家電のオアシス 大阪店",
-      "url": "https://store.shopping.yahoo.co.jp/kaden-oasis/4549995648294.html",
+      "name": "Apple iPhone 17 Pro 256GB シルバー[ラッピング可]",
+      "price": 202000,
+      "store": "測定の森Yahoo!ショッピング店",
+      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
       "in_stock": true,
       "buyback_price": 185000,
-      "safe_profit": -29500,
-      "cash_profit": -26500,
+      "safe_profit": -20500,
+      "cash_profit": -17500,
       "grade": "D",
       "buy_threshold": 171500,
-      "required_rise": 39500
+      "required_rise": 30500
     },
     "switch2-multilang": {
       "source": "yahoo",
@@ -109,17 +109,17 @@
     "pokemon-inferno-x": {
       "source": "yahoo",
       "jan": "4521329431529",
-      "name": "【シュリンクなし】ポケモンカードゲーム MEGA 拡張パック インフェルノX BOX",
-      "price": 18400,
-      "store": "ラッコポッケ Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/shijimi-ya/pokemon-card-0024b-1box-2509.html",
+      "name": "最安 即納【シュリンク付き 新品未開封】ポケモンカードゲーム MEGA 拡張パック インフェルノX BOX ボックス ポケモン 2025/9/26 送料無料",
+      "price": 18000,
+      "store": "オンラインショップ ミヤビ",
+      "url": "https://store.shopping.yahoo.co.jp/yosabei/4521329431529.html",
       "in_stock": true,
       "buyback_price": 14000,
-      "safe_profit": -7900,
-      "cash_profit": -4900,
+      "safe_profit": -7500,
+      "cash_profit": -4500,
       "grade": "D",
       "buy_threshold": 500,
-      "required_rise": 17900
+      "required_rise": 17500
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
@@ -170,16 +170,16 @@
       "source": "yahoo",
       "jan": "4537694368810",
       "name": "アスク ZOTAC GAMING GeForce RTX 5060 Ti 16GB Twin Edge OC ZT-B50620H-10M PCIExp",
-      "price": 174513,
-      "store": "お宝マーケットヤフー店",
-      "url": "https://store.shopping.yahoo.co.jp/ecjoyecj23/21754532.html",
+      "price": 190808,
+      "store": "ECJOY!",
+      "url": "https://store.shopping.yahoo.co.jp/ecj/21754532.html",
       "in_stock": true,
       "buyback_price": 87600,
-      "safe_profit": -90413,
-      "cash_profit": -87413,
+      "safe_profit": -106708,
+      "cash_profit": -103708,
       "grade": "D",
       "buy_threshold": 74100,
-      "required_rise": 100413
+      "required_rise": 116708
     }
   }
 }
