@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T15:22:47+09:00",
+  "checked_at": "2026-12-19T22:19:13+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -20,16 +20,16 @@
       "source": "yahoo",
       "jan": "4549995649314",
       "name": "★アップル / APPLE iPhone 17 Pro Max 512GB SIMフリー [シルバー] (SIMフリー)【スマートフォン】【送料無料】",
-      "price": 241850,
+      "price": 241800,
       "store": "ディーライズ2号",
       "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000922498.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17850,
-      "cash_profit": -14850,
+      "safe_profit": -17800,
+      "cash_profit": -14800,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27850
+      "required_rise": 27800
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
@@ -80,16 +80,16 @@
       "source": "yahoo",
       "jan": "4547410529494",
       "name": "[新品・未使用] FUJIFILM X100VI-B ブラック コンパクトデジタルカメラ",
-      "price": 367727,
+      "price": 399999,
       "store": "Quality Shop",
       "url": "https://store.shopping.yahoo.co.jp/quality-shop/m-x100vi-9494-k.html",
       "in_stock": true,
       "buyback_price": 270600,
-      "safe_profit": -100627,
-      "cash_profit": -97627,
+      "safe_profit": -132899,
+      "cash_profit": -129899,
       "grade": "D",
       "buy_threshold": 257100,
-      "required_rise": 110627
+      "required_rise": 142899
     },
     "onepiece-op17": {
       "source": "yahoo",
