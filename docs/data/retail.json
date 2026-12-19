@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T09:36:41+09:00",
+  "checked_at": "2026-12-19T15:22:47+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -19,17 +19,17 @@
     "iphone-17-pro-max-512": {
       "source": "yahoo",
       "jan": "4549995649314",
-      "name": "新品未開封 Apple iPhone 17 Promax 512GB シルバー MFYC4J/A SIMロック解除済 SIMフリー4549995649314m",
-      "price": 241899,
-      "store": "KizunaStore",
-      "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995649314m.html",
+      "name": "★アップル / APPLE iPhone 17 Pro Max 512GB SIMフリー [シルバー] (SIMフリー)【スマートフォン】【送料無料】",
+      "price": 241850,
+      "store": "ディーライズ2号",
+      "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000922498.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17899,
-      "cash_profit": -14899,
+      "safe_profit": -17850,
+      "cash_profit": -14850,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27899
+      "required_rise": 27850
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
@@ -39,27 +39,27 @@
       "store": "測定の森Yahoo!ショッピング店",
       "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
       "in_stock": true,
-      "buyback_price": 185000,
-      "safe_profit": -20500,
-      "cash_profit": -17500,
+      "buyback_price": 186000,
+      "safe_profit": -19500,
+      "cash_profit": -16500,
       "grade": "D",
-      "buy_threshold": 171500,
-      "required_rise": 30500
+      "buy_threshold": 172500,
+      "required_rise": 29500
     },
     "switch2-multilang": {
       "source": "yahoo",
       "jan": "4902370552683",
-      "name": "★Nintendo / 任天堂 Nintendo Switch 2 多言語対応 BEE-S-KB6AA【送料無料】",
-      "price": 92660,
-      "store": "ディーライズ2号",
-      "url": "https://store.shopping.yahoo.co.jp/d-rise2/p003000032325.html",
+      "name": "ゲーム機  Nintendo Switch 2 (多言語版) BEE-S-KB6AA",
+      "price": 92659,
+      "store": "ア-チホ-ルセ-ル",
+      "url": "https://store.shopping.yahoo.co.jp/archholesale/1313151.html",
       "in_stock": true,
       "buyback_price": 80000,
-      "safe_profit": -16160,
-      "cash_profit": -13160,
+      "safe_profit": -16159,
+      "cash_profit": -13159,
       "grade": "D",
       "buy_threshold": 66500,
-      "required_rise": 26160
+      "required_rise": 26159
     },
     "ps5-slim-cfi-2000a01": {
       "source": "yahoo",
@@ -109,17 +109,17 @@
     "pokemon-inferno-x": {
       "source": "yahoo",
       "jan": "4521329431529",
-      "name": "最安 即納【シュリンク付き 新品未開封】ポケモンカードゲーム MEGA 拡張パック インフェルノX BOX ボックス ポケモン 2025/9/26 送料無料",
-      "price": 18000,
-      "store": "オンラインショップ ミヤビ",
-      "url": "https://store.shopping.yahoo.co.jp/yosabei/4521329431529.html",
+      "name": "(シュリンクなしBOX ペリペリ付き) ポケモンカードゲーム MEGA 拡張パック インフェルノX　1BOX",
+      "price": 17990,
+      "store": "太郎坊 Yahoo!店",
+      "url": "https://store.shopping.yahoo.co.jp/taroubou/pokemon-infernox.html",
       "in_stock": true,
       "buyback_price": 14000,
-      "safe_profit": -7500,
-      "cash_profit": -4500,
+      "safe_profit": -7490,
+      "cash_profit": -4490,
       "grade": "D",
       "buy_threshold": 500,
-      "required_rise": 17500
+      "required_rise": 17490
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
