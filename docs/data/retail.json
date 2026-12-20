@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-20T22:28:32+09:00",
+  "checked_at": "2026-12-21T03:32:01+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
       "jan": "4549995649154",
-      "name": "★新品未開封 Apple SIMフリー iPhone17 256GB ブラック  MG674J/A A3519 利用制限〇 本体  eSIM専用端末♪高質ガラスフィルムと透明ケースプレゼント",
-      "price": 161500,
-      "store": "ジェーシカモバイル2号店",
-      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995649153.html",
+      "name": "『新品外箱傷みあり』Apple(アップル)iPhone 17 256GB ブラック MG674J/A 未開封 SIMフリー",
+      "price": 161400,
+      "store": "ノア商社Yahoo!店",
+      "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995649154-wk.html",
       "in_stock": true,
       "buyback_price": 141000,
-      "safe_profit": -24000,
-      "cash_profit": -21000,
+      "safe_profit": -23900,
+      "cash_profit": -20900,
       "grade": "D",
       "buy_threshold": 127500,
-      "required_rise": 34000
+      "required_rise": 33900
     },
     "iphone-17-pro-max-512": {
       "source": "yahoo",
