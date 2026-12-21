@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T18:10:32+09:00",
+  "checked_at": "2026-12-22T04:07:41+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -94,17 +94,17 @@
     "onepiece-op17": {
       "source": "yahoo",
       "jan": "4582770058406",
-      "name": "バンダイ(BANDAI) ONE PIECEカードゲーム ブースターパック 世界最強の戦士【OP-17】 (BOX)24パック入り",
-      "price": 9830,
-      "store": "Brass Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/brass-esp/4582770058406-004104.html",
+      "name": "[バンダイ] ワンピース カードゲーム ブースターパック ブースターパック 世界最強の戦士【OP-17】 [1ボックス販売24パック入]",
+      "price": 9900,
+      "store": "秋葉原　アウトレットプラザ",
+      "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001114191.html",
       "in_stock": true,
       "buyback_price": 6500,
-      "safe_profit": -6830,
-      "cash_profit": -3830,
+      "safe_profit": -6900,
+      "cash_profit": -3900,
       "grade": "D",
       "buy_threshold": -7000,
-      "required_rise": 16830
+      "required_rise": 16900
     },
     "pokemon-inferno-x": {
       "source": "yahoo",
