@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T11:15:19+09:00",
+  "checked_at": "2026-12-21T18:10:32+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -19,17 +19,17 @@
     "iphone-17-pro-max-512": {
       "source": "yahoo",
       "jan": "4549995649314",
-      "name": "【新品未開封】iPhone 17 Pro Max 512GB [シルバー]【日曜日以外即日発送】【送料無料】",
-      "price": 241800,
-      "store": "モバイル販売",
-      "url": "https://store.shopping.yahoo.co.jp/kaikyou/4549995649314.html",
+      "name": "Apple iPhone 17 Pro Max 512GB シルバー[ラッピング不可]KW",
+      "price": 241799,
+      "store": "測定の森Yahoo!ショッピング店",
+      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17800,
-      "cash_profit": -14800,
+      "safe_profit": -17799,
+      "cash_profit": -14799,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27800
+      "required_rise": 27799
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
@@ -99,42 +99,42 @@
       "store": "Brass Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/brass-esp/4582770058406-004104.html",
       "in_stock": true,
-      "buyback_price": 7300,
-      "safe_profit": -6030,
-      "cash_profit": -3030,
+      "buyback_price": 6500,
+      "safe_profit": -6830,
+      "cash_profit": -3830,
       "grade": "D",
-      "buy_threshold": -6200,
-      "required_rise": 16030
+      "buy_threshold": -7000,
+      "required_rise": 16830
     },
     "pokemon-inferno-x": {
       "source": "yahoo",
       "jan": "4521329431529",
-      "name": "(シュリンクなしBOX ペリペリ付き) ポケモンカードゲーム MEGA 拡張パック インフェルノX　1BOX",
-      "price": 18300,
-      "store": "太郎坊 Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/taroubou/pokemon-infernox.html",
+      "name": "ポケモンカードゲーム MEGA 拡張パック インフェルノX BOX 【シュリンク付き未開封品】",
+      "price": 16500,
+      "store": "お宝あっと町田Yahoo!ショップ",
+      "url": "https://store.shopping.yahoo.co.jp/otakara-machida/0320250924101.html",
       "in_stock": true,
       "buyback_price": 13000,
-      "safe_profit": -8800,
-      "cash_profit": -5800,
+      "safe_profit": -7000,
+      "cash_profit": -4000,
       "grade": "D",
       "buy_threshold": -500,
-      "required_rise": 18800
+      "required_rise": 17000
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
       "jan": "0199291152984",
-      "name": "【土日、祝日発送】訳あり 新品未開封品【Nランク】ROG Xbox Ally X RC73XA-Z2E24G1T ブラック 199291152984 ※外箱痛み",
-      "price": 145860,
-      "store": "panda mobile",
-      "url": "https://store.shopping.yahoo.co.jp/panda-mobile/199291152984-nw.html",
-      "in_stock": false,
+      "name": "ASUS ROG Xbox Ally X RC73XA-Z2E24G1T ブラック ゲーミングPC 7インチ Ryzen AI Z2 24GBメモリ",
+      "price": 172105,
+      "store": "秋葉原　アウトレットプラザ",
+      "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001095749.html",
+      "in_stock": true,
       "buyback_price": 154700,
-      "safe_profit": 5340,
-      "cash_profit": 8340,
+      "safe_profit": -20905,
+      "cash_profit": -17905,
       "grade": "D",
       "buy_threshold": 141200,
-      "required_rise": 4660
+      "required_rise": 30905
     },
     "rtx-5080-asus-astral": {
       "source": "yahoo",
