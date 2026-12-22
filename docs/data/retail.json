@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T01:53:54+09:00",
+  "checked_at": "2026-12-23T07:05:30+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -20,16 +20,16 @@
       "source": "yahoo",
       "jan": "4549995649314",
       "name": "Apple iPhone 17 Pro Max 512GB シルバー SIMフリー MFYC4J/A[ラッピング不可] KW",
-      "price": 241789,
+      "price": 241799,
       "store": "測定の森Yahoo!ショッピング店",
       "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17789,
-      "cash_profit": -14789,
+      "safe_profit": -17799,
+      "cash_profit": -14799,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27789
+      "required_rise": 27799
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
