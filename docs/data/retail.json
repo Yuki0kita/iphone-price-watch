@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T10:32:28+09:00",
+  "checked_at": "2026-12-22T18:03:04+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -19,7 +19,7 @@
     "iphone-17-pro-max-512": {
       "source": "yahoo",
       "jan": "4549995649314",
-      "name": "Apple iPhone 17 Pro Max 512GB シルバー[ラッピング不可]KW",
+      "name": "Apple iPhone 17 Pro Max 512GB シルバー SIMフリー MFYC4J/A[ラッピング不可] KW",
       "price": 241799,
       "store": "測定の森Yahoo!ショッピング店",
       "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
@@ -34,7 +34,7 @@
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "Apple iPhone 17 Pro 256GB シルバー[ラッピング可]",
+      "name": "Apple iPhone 17 Pro 256GB シルバー SIMフリー MG854J/A[ラッピング不可] KW",
       "price": 202000,
       "store": "測定の森Yahoo!ショッピング店",
       "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
@@ -80,31 +80,31 @@
       "source": "yahoo",
       "jan": "4547410529494",
       "name": "[新品・未使用] FUJIFILM X100VI-B ブラック コンパクトデジタルカメラ",
-      "price": 399999,
+      "price": 999999,
       "store": "Quality Shop",
       "url": "https://store.shopping.yahoo.co.jp/quality-shop/m-x100vi-9494-k.html",
       "in_stock": true,
       "buyback_price": 270600,
-      "safe_profit": -132899,
-      "cash_profit": -129899,
+      "safe_profit": -732899,
+      "cash_profit": -729899,
       "grade": "D",
       "buy_threshold": 257100,
-      "required_rise": 142899
+      "required_rise": 742899
     },
     "onepiece-op17": {
       "source": "yahoo",
       "jan": "4582770058406",
-      "name": "ONE PIECEカードゲーム ブースターパック 世界最強の戦士 OP-17 [BOX]",
-      "price": 9899,
-      "store": "らいぶshop",
-      "url": "https://store.shopping.yahoo.co.jp/light-hikari/4582770058406.html",
+      "name": "【新品未開封】ONE PIECEカードゲーム ブースターパック 世界最強の戦士【OP-17】(BOX)24パック入【バンダイ】",
+      "price": 8800,
+      "store": "エルエルハット",
+      "url": "https://store.shopping.yahoo.co.jp/llhat/4582770058406.html",
       "in_stock": true,
-      "buyback_price": 6500,
-      "safe_profit": -6899,
-      "cash_profit": -3899,
+      "buyback_price": 6000,
+      "safe_profit": -6300,
+      "cash_profit": -3300,
       "grade": "D",
-      "buy_threshold": -7000,
-      "required_rise": 16899
+      "buy_threshold": -7500,
+      "required_rise": 16300
     },
     "pokemon-inferno-x": {
       "source": "yahoo",
@@ -124,17 +124,17 @@
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
       "jan": "0199291152984",
-      "name": "ASUS ROG Xbox Ally X RC73XA-Z2E24G1T ブラック ゲーミングPC 7インチ Ryzen AI Z2 24GBメモリ",
-      "price": 172105,
-      "store": "秋葉原　アウトレットプラザ",
-      "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001095749.html",
-      "in_stock": true,
+      "name": "【土日、祝日発送】訳あり 新品未開封品【Nランク】ROG Xbox Ally X RC73XA-Z2E24G1T ブラック 199291152984 ※外箱痛み",
+      "price": 145860,
+      "store": "panda mobile",
+      "url": "https://store.shopping.yahoo.co.jp/panda-mobile/199291152984-nw.html",
+      "in_stock": false,
       "buyback_price": 154700,
-      "safe_profit": -20905,
-      "cash_profit": -17905,
+      "safe_profit": 5340,
+      "cash_profit": 8340,
       "grade": "D",
       "buy_threshold": 141200,
-      "required_rise": 30905
+      "required_rise": 4660
     },
     "rtx-5080-asus-astral": {
       "source": "yahoo",

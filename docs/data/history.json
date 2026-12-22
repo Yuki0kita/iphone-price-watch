@@ -29233,5 +29233,38 @@
     "ok": true,
     "retail_price": 9899,
     "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-22T18:03:04+09:00",
+    "product_id": "fujifilm-x100vi-black",
+    "product_name": "FUJIFILM X100VI ブラック",
+    "price": 270600,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 999999,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-22T18:03:04+09:00",
+    "product_id": "onepiece-op17",
+    "product_name": "ONE PIECE OP-17 世界最強の戦士 BOX",
+    "price": 6000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/tradeCards",
+    "ok": true,
+    "retail_price": 8800,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-22T18:03:04+09:00",
+    "product_id": "rog-xbox-ally-x-1tb",
+    "product_name": "ASUS ROG Xbox Ally X 1TB ブラック",
+    "price": 154700,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 145860,
+    "retail_source": "yahoo"
   }
 ]
