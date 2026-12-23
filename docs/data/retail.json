@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T07:05:30+09:00",
+  "checked_at": "2026-12-23T11:30:19+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -114,12 +114,12 @@
       "store": "お宝あっと町田Yahoo!ショップ",
       "url": "https://store.shopping.yahoo.co.jp/otakara-machida/0320250924101.html",
       "in_stock": true,
-      "buyback_price": 13000,
-      "safe_profit": -7000,
-      "cash_profit": -4000,
+      "buyback_price": 12500,
+      "safe_profit": -7500,
+      "cash_profit": -4500,
       "grade": "D",
-      "buy_threshold": -500,
-      "required_rise": 17000
+      "buy_threshold": -1000,
+      "required_rise": 17500
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
@@ -144,12 +144,12 @@
       "store": "BNT",
       "url": "https://store.shopping.yahoo.co.jp/bnt/rog-astral-rtx5080-o16g-gaming.html",
       "in_stock": true,
-      "buyback_price": 298000,
-      "safe_profit": -140500,
-      "cash_profit": -137500,
+      "buyback_price": 299800,
+      "safe_profit": -138700,
+      "cash_profit": -135700,
       "grade": "D",
-      "buy_threshold": 284500,
-      "required_rise": 150500
+      "buy_threshold": 286300,
+      "required_rise": 148700
     },
     "rtx-5070ti-msi-ventus-3x": {
       "source": "yahoo",

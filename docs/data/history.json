@@ -29418,5 +29418,27 @@
     "ok": true,
     "retail_price": 241799,
     "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-23T11:30:19+09:00",
+    "product_id": "pokemon-inferno-x",
+    "product_name": "ポケモンカード MEGA インフェルノX BOX",
+    "price": 12500,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/tradeCards",
+    "ok": true,
+    "retail_price": 16500,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-23T11:30:19+09:00",
+    "product_id": "rtx-5080-asus-astral",
+    "product_name": "ASUS ROG ASTRAL RTX5080 O16G GAMING",
+    "price": 299800,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 435000,
+    "retail_source": "yahoo"
   }
 ]
