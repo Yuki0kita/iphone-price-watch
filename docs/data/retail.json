@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-23T11:30:19+09:00",
+  "checked_at": "2026-12-23T19:17:59+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
       "jan": "4549995649154",
-      "name": "『新品外箱傷みあり』Apple(アップル)iPhone 17 256GB ブラック MG674J/A 未開封 SIMフリー",
-      "price": 161400,
-      "store": "ノア商社Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995649154-wk.html",
+      "name": "iPhone17 256GB ブラック MG674J/A SIMフリー 新品・未使用 本体 0426",
+      "price": 156980,
+      "store": "モバステ",
+      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17256gb-k-s-0426.html",
       "in_stock": true,
       "buyback_price": 141000,
-      "safe_profit": -23900,
-      "cash_profit": -20900,
+      "safe_profit": -19480,
+      "cash_profit": -16480,
       "grade": "D",
       "buy_threshold": 127500,
-      "required_rise": 33900
+      "required_rise": 29480
     },
     "iphone-17-pro-max-512": {
       "source": "yahoo",
@@ -49,17 +49,17 @@
     "switch2-multilang": {
       "source": "yahoo",
       "jan": "4902370552683",
-      "name": "ゲーム機  Nintendo Switch 2 (多言語版) BEE-S-KB6AA",
-      "price": 92659,
-      "store": "ア-チホ-ルセ-ル",
-      "url": "https://store.shopping.yahoo.co.jp/archholesale/1313151.html",
+      "name": "【新品 箱不良・シュリンク破れ品】Nintendo Switch 2 多言語版 BEE-S-KB6AA",
+      "price": 92500,
+      "store": "電子問屋",
+      "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370552683-a.html",
       "in_stock": true,
-      "buyback_price": 80000,
-      "safe_profit": -16159,
-      "cash_profit": -13159,
+      "buyback_price": 79500,
+      "safe_profit": -16500,
+      "cash_profit": -13500,
       "grade": "D",
-      "buy_threshold": 66500,
-      "required_rise": 26159
+      "buy_threshold": 66000,
+      "required_rise": 26500
     },
     "ps5-slim-cfi-2000a01": {
       "source": "yahoo",
@@ -80,16 +80,16 @@
       "source": "yahoo",
       "jan": "4547410529494",
       "name": "[新品・未使用] FUJIFILM X100VI-B ブラック コンパクトデジタルカメラ",
-      "price": 999999,
+      "price": 447872,
       "store": "Quality Shop",
       "url": "https://store.shopping.yahoo.co.jp/quality-shop/m-x100vi-9494-k.html",
       "in_stock": true,
       "buyback_price": 270600,
-      "safe_profit": -732899,
-      "cash_profit": -729899,
+      "safe_profit": -180772,
+      "cash_profit": -177772,
       "grade": "D",
       "buy_threshold": 257100,
-      "required_rise": 742899
+      "required_rise": 190772
     },
     "onepiece-op17": {
       "source": "yahoo",
@@ -124,17 +124,17 @@
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
       "jan": "0199291152984",
-      "name": "【土日、祝日発送】訳あり 新品未開封品【Nランク】ROG Xbox Ally X RC73XA-Z2E24G1T ブラック 199291152984 ※外箱痛み",
-      "price": 145860,
-      "store": "panda mobile",
-      "url": "https://store.shopping.yahoo.co.jp/panda-mobile/199291152984-nw.html",
-      "in_stock": false,
+      "name": "ASUS ROG Xbox Ally X RC73XA-Z2E24G1T ブラック ゲーミングPC 7インチ Ryzen AI Z2 24GBメモリ",
+      "price": 176090,
+      "store": "秋葉原　アウトレットプラザ",
+      "url": "https://store.shopping.yahoo.co.jp/outletplaza/40001095749.html",
+      "in_stock": true,
       "buyback_price": 154700,
-      "safe_profit": 5340,
-      "cash_profit": 8340,
+      "safe_profit": -24890,
+      "cash_profit": -21890,
       "grade": "D",
       "buy_threshold": 141200,
-      "required_rise": 4660
+      "required_rise": 34890
     },
     "rtx-5080-asus-astral": {
       "source": "yahoo",
@@ -159,12 +159,12 @@
       "store": "BNT",
       "url": "https://store.shopping.yahoo.co.jp/bnt/g507t-16v3c.html",
       "in_stock": true,
-      "buyback_price": 167000,
-      "safe_profit": -84300,
-      "cash_profit": -81300,
+      "buyback_price": 168300,
+      "safe_profit": -83000,
+      "cash_profit": -80000,
       "grade": "D",
-      "buy_threshold": 153500,
-      "required_rise": 94300
+      "buy_threshold": 154800,
+      "required_rise": 93000
     },
     "rtx-5060ti-zotac-twin-edge": {
       "source": "yahoo",
@@ -174,12 +174,12 @@
       "store": "shopooo by GMO",
       "url": "https://store.shopping.yahoo.co.jp/itempost/1-pc4u-93648.html",
       "in_stock": true,
-      "buyback_price": 87600,
-      "safe_profit": -89900,
-      "cash_profit": -86900,
+      "buyback_price": 88900,
+      "safe_profit": -88600,
+      "cash_profit": -85600,
       "grade": "D",
-      "buy_threshold": 74100,
-      "required_rise": 99900
+      "buy_threshold": 75400,
+      "required_rise": 98600
     }
   }
 }
