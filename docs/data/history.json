@@ -29713,5 +29713,38 @@
     "ok": true,
     "retail_price": 174000,
     "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-24T20:37:44+09:00",
+    "product_id": "iphone-17-pro-256",
+    "product_name": "iPhone 17 Pro 256GB",
+    "price": 186000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/productDetail/1374/1936",
+    "ok": true,
+    "retail_price": 202979,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-24T20:37:44+09:00",
+    "product_id": "fujifilm-x100vi-black",
+    "product_name": "FUJIFILM X100VI ブラック",
+    "price": 270600,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 344999,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-24T20:37:44+09:00",
+    "product_id": "pokemon-inferno-x",
+    "product_name": "ポケモンカード MEGA インフェルノX BOX",
+    "price": 12000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/tradeCards",
+    "ok": true,
+    "retail_price": 16500,
+    "retail_source": "yahoo"
   }
 ]

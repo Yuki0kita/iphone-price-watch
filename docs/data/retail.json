@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T12:23:20+09:00",
+  "checked_at": "2026-12-24T20:37:44+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -35,16 +35,16 @@
       "source": "yahoo",
       "jan": "4549995648294",
       "name": "Apple iPhone 17 Pro 256GB シルバー SIMフリー MG854J/A[ラッピング不可] KW",
-      "price": 203000,
+      "price": 202979,
       "store": "測定の森Yahoo!ショッピング店",
       "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
       "in_stock": true,
       "buyback_price": 186000,
-      "safe_profit": -20500,
-      "cash_profit": -17500,
+      "safe_profit": -20479,
+      "cash_profit": -17479,
       "grade": "D",
       "buy_threshold": 172500,
-      "required_rise": 30500
+      "required_rise": 30479
     },
     "switch2-multilang": {
       "source": "yahoo",
@@ -80,16 +80,16 @@
       "source": "yahoo",
       "jan": "4547410529494",
       "name": "[新品・未使用] FUJIFILM X100VI-B ブラック コンパクトデジタルカメラ",
-      "price": 447323,
+      "price": 344999,
       "store": "Quality Shop",
       "url": "https://store.shopping.yahoo.co.jp/quality-shop/m-x100vi-9494-k.html",
       "in_stock": true,
       "buyback_price": 270600,
-      "safe_profit": -180223,
-      "cash_profit": -177223,
+      "safe_profit": -77899,
+      "cash_profit": -74899,
       "grade": "D",
       "buy_threshold": 257100,
-      "required_rise": 190223
+      "required_rise": 87899
     },
     "onepiece-op17": {
       "source": "yahoo",
@@ -114,12 +114,12 @@
       "store": "お宝あっと町田Yahoo!ショップ",
       "url": "https://store.shopping.yahoo.co.jp/otakara-machida/0320250924101.html",
       "in_stock": true,
-      "buyback_price": 12500,
-      "safe_profit": -7500,
-      "cash_profit": -4500,
+      "buyback_price": 12000,
+      "safe_profit": -8000,
+      "cash_profit": -5000,
       "grade": "D",
-      "buy_threshold": -1000,
-      "required_rise": 17500
+      "buy_threshold": -1500,
+      "required_rise": 18000
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
