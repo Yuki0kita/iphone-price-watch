@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T08:08:12+09:00",
+  "checked_at": "2026-12-24T12:23:20+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -20,31 +20,31 @@
       "source": "yahoo",
       "jan": "4549995649314",
       "name": "Apple iPhone 17 Pro Max 512GB シルバー SIMフリー MFYC4J/A[ラッピング不可] KW",
-      "price": 241799,
+      "price": 241797,
       "store": "測定の森Yahoo!ショッピング店",
       "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17799,
-      "cash_profit": -14799,
+      "safe_profit": -17797,
+      "cash_profit": -14797,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27799
+      "required_rise": 27797
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "Apple iPhone 17 Pro 256GB SIMフリー [シルバー] 国内正規品・新品未開封",
-      "price": 208300,
-      "store": "エスアイカメラ(夏季休暇中も営業・出荷致します)",
-      "url": "https://store.shopping.yahoo.co.jp/shinax/4549995648294.html",
+      "name": "Apple iPhone 17 Pro 256GB シルバー SIMフリー MG854J/A[ラッピング不可] KW",
+      "price": 203000,
+      "store": "測定の森Yahoo!ショッピング店",
+      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
       "in_stock": true,
       "buyback_price": 186000,
-      "safe_profit": -25800,
-      "cash_profit": -22800,
+      "safe_profit": -20500,
+      "cash_profit": -17500,
       "grade": "D",
       "buy_threshold": 172500,
-      "required_rise": 35800
+      "required_rise": 30500
     },
     "switch2-multilang": {
       "source": "yahoo",
@@ -80,16 +80,16 @@
       "source": "yahoo",
       "jan": "4547410529494",
       "name": "[新品・未使用] FUJIFILM X100VI-B ブラック コンパクトデジタルカメラ",
-      "price": 447872,
+      "price": 447323,
       "store": "Quality Shop",
       "url": "https://store.shopping.yahoo.co.jp/quality-shop/m-x100vi-9494-k.html",
       "in_stock": true,
       "buyback_price": 270600,
-      "safe_profit": -180772,
-      "cash_profit": -177772,
+      "safe_profit": -180223,
+      "cash_profit": -177223,
       "grade": "D",
       "buy_threshold": 257100,
-      "required_rise": 190772
+      "required_rise": 190223
     },
     "onepiece-op17": {
       "source": "yahoo",
@@ -144,12 +144,12 @@
       "store": "BNT",
       "url": "https://store.shopping.yahoo.co.jp/bnt/rog-astral-rtx5080-o16g-gaming.html",
       "in_stock": true,
-      "buyback_price": 299800,
-      "safe_profit": -138700,
-      "cash_profit": -135700,
+      "buyback_price": 301100,
+      "safe_profit": -137400,
+      "cash_profit": -134400,
       "grade": "D",
-      "buy_threshold": 286300,
-      "required_rise": 148700
+      "buy_threshold": 287600,
+      "required_rise": 147400
     },
     "rtx-5070ti-msi-ventus-3x": {
       "source": "yahoo",
@@ -159,12 +159,12 @@
       "store": "BNT",
       "url": "https://store.shopping.yahoo.co.jp/bnt/g507t-16v3c.html",
       "in_stock": true,
-      "buyback_price": 168300,
-      "safe_profit": -83000,
-      "cash_profit": -80000,
+      "buyback_price": 169600,
+      "safe_profit": -81700,
+      "cash_profit": -78700,
       "grade": "D",
-      "buy_threshold": 154800,
-      "required_rise": 93000
+      "buy_threshold": 156100,
+      "required_rise": 91700
     },
     "rtx-5060ti-zotac-twin-edge": {
       "source": "yahoo",
@@ -174,12 +174,12 @@
       "store": "shopooo by GMO",
       "url": "https://store.shopping.yahoo.co.jp/itempost/1-pc4u-93648.html",
       "in_stock": true,
-      "buyback_price": 88900,
-      "safe_profit": -88600,
-      "cash_profit": -85600,
+      "buyback_price": 90200,
+      "safe_profit": -87300,
+      "cash_profit": -84300,
       "grade": "D",
-      "buy_threshold": 75400,
-      "required_rise": 98600
+      "buy_threshold": 76700,
+      "required_rise": 97300
     }
   }
 }
