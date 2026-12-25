@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-25T08:31:34+09:00",
+  "checked_at": "2026-12-25T15:17:46+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
       "jan": "4549995649154",
-      "name": "iPhone17 256GB ブラック MG674J/A SIMフリー 新品・未使用 本体 7320",
-      "price": 156980,
-      "store": "モバステ",
-      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17256gb-k-s-7320.html",
+      "name": "『新品外箱傷みあり』Apple(アップル)iPhone 17 256GB ブラック MG674J/A 未開封 SIMフリー",
+      "price": 161399,
+      "store": "ノア商社Yahoo!店",
+      "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995649154-wk.html",
       "in_stock": true,
       "buyback_price": 141000,
-      "safe_profit": -19480,
-      "cash_profit": -16480,
+      "safe_profit": -23899,
+      "cash_profit": -20899,
       "grade": "D",
       "buy_threshold": 127500,
-      "required_rise": 29480
+      "required_rise": 33899
     },
     "iphone-17-pro-max-512": {
       "source": "yahoo",
@@ -50,16 +50,16 @@
       "source": "yahoo",
       "jan": "4902370552683",
       "name": "【新品 箱不良・シュリンク破れ品】Nintendo Switch 2 多言語版 BEE-S-KB6AA",
-      "price": 92500,
+      "price": 92000,
       "store": "電子問屋",
       "url": "https://store.shopping.yahoo.co.jp/densidonya/4902370552683-a.html",
       "in_stock": true,
       "buyback_price": 79500,
-      "safe_profit": -16500,
-      "cash_profit": -13500,
+      "safe_profit": -16000,
+      "cash_profit": -13000,
       "grade": "D",
       "buy_threshold": 66000,
-      "required_rise": 26500
+      "required_rise": 26000
     },
     "ps5-slim-cfi-2000a01": {
       "source": "yahoo",
@@ -144,12 +144,12 @@
       "store": "BNT",
       "url": "https://store.shopping.yahoo.co.jp/bnt/rog-astral-rtx5080-o16g-gaming.html",
       "in_stock": true,
-      "buyback_price": 301100,
-      "safe_profit": -137400,
-      "cash_profit": -134400,
+      "buyback_price": 302400,
+      "safe_profit": -136100,
+      "cash_profit": -133100,
       "grade": "D",
-      "buy_threshold": 287600,
-      "required_rise": 147400
+      "buy_threshold": 288900,
+      "required_rise": 146100
     },
     "rtx-5070ti-msi-ventus-3x": {
       "source": "yahoo",
@@ -159,12 +159,12 @@
       "store": "BNT",
       "url": "https://store.shopping.yahoo.co.jp/bnt/g507t-16v3c.html",
       "in_stock": true,
-      "buyback_price": 169600,
-      "safe_profit": -81700,
-      "cash_profit": -78700,
+      "buyback_price": 170900,
+      "safe_profit": -80400,
+      "cash_profit": -77400,
       "grade": "D",
-      "buy_threshold": 156100,
-      "required_rise": 91700
+      "buy_threshold": 157400,
+      "required_rise": 90400
     },
     "rtx-5060ti-zotac-twin-edge": {
       "source": "yahoo",
@@ -174,12 +174,12 @@
       "store": "shopooo by GMO",
       "url": "https://store.shopping.yahoo.co.jp/itempost/1-pc4u-93648.html",
       "in_stock": true,
-      "buyback_price": 90200,
-      "safe_profit": -87300,
-      "cash_profit": -84300,
+      "buyback_price": 91500,
+      "safe_profit": -86000,
+      "cash_profit": -83000,
       "grade": "D",
-      "buy_threshold": 76700,
-      "required_rise": 97300
+      "buy_threshold": 78000,
+      "required_rise": 96000
     }
   }
 }
