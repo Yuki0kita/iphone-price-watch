@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T23:50:27+09:00",
+  "checked_at": "2026-12-26T05:36:26+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -154,17 +154,17 @@
     "rtx-5070ti-msi-ventus-3x": {
       "source": "yahoo",
       "jan": "4711377301589",
-      "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC グラフィックボード",
-      "price": 256120,
-      "store": "XPRICE Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/aprice/4711377301589.html",
-      "in_stock": true,
+      "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC G507T-16V3C 16GB GDDR7",
+      "price": 247800,
+      "store": "BNT",
+      "url": "https://store.shopping.yahoo.co.jp/bnt/g507t-16v3c.html",
+      "in_stock": false,
       "buyback_price": 170900,
-      "safe_profit": -88720,
-      "cash_profit": -85720,
+      "safe_profit": -80400,
+      "cash_profit": -77400,
       "grade": "D",
       "buy_threshold": 157400,
-      "required_rise": 98720
+      "required_rise": 90400
     },
     "rtx-5060ti-zotac-twin-edge": {
       "source": "yahoo",
