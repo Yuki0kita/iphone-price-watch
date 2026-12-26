@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-26T16:23:35+09:00",
+  "checked_at": "2026-12-26T23:56:33+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
       "jan": "4549995649154",
-      "name": "『新品外箱傷みあり』Apple(アップル)iPhone 17 256GB ブラック MG674J/A 未開封 SIMフリー",
-      "price": 161399,
-      "store": "ノア商社Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/noahshoping/4549995649154-wk.html",
+      "name": "★【開封済】新品 未使用 Apple SIMフリーiPhone17 256GB ブラック  MG674J/A A3519 本体  eSIM専用端末♪ガラスフィルムと透明ケースプレゼント",
+      "price": 149800,
+      "store": "ジェーシカモバイル2号店",
+      "url": "https://store.shopping.yahoo.co.jp/jcka-mobile2/4549995649155.html",
       "in_stock": true,
       "buyback_price": 141000,
-      "safe_profit": -23899,
-      "cash_profit": -20899,
+      "safe_profit": -12300,
+      "cash_profit": -9300,
       "grade": "D",
       "buy_threshold": 127500,
-      "required_rise": 33899
+      "required_rise": 22300
     },
     "iphone-17-pro-max-512": {
       "source": "yahoo",
@@ -34,17 +34,17 @@
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "Apple iPhone 17 Pro 256GB シルバー SIMフリー MG854J/A[ラッピング不可] KW",
-      "price": 202979,
-      "store": "測定の森Yahoo!ショッピング店",
-      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
+      "name": "iPhone17 Pro 256GB シルバー MG854J/A SIMフリー 新品・未使用 本体 2059",
+      "price": 201980,
+      "store": "モバステ",
+      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17pro256gb-s-s-2059.html",
       "in_stock": true,
       "buyback_price": 186000,
-      "safe_profit": -20479,
-      "cash_profit": -17479,
+      "safe_profit": -19480,
+      "cash_profit": -16480,
       "grade": "D",
       "buy_threshold": 172500,
-      "required_rise": 30479
+      "required_rise": 29480
     },
     "switch2-multilang": {
       "source": "yahoo",
@@ -96,8 +96,8 @@
       "jan": "4582770058406",
       "name": "ONE PIECEカードゲーム ブースターパック 世界最強の戦士 OP-17 [BOX]",
       "price": 9899,
-      "store": "らいぶshop",
-      "url": "https://store.shopping.yahoo.co.jp/light-hikari/4582770058406.html",
+      "store": "らいぶshop2号店",
+      "url": "https://store.shopping.yahoo.co.jp/live2/4582770058406.html",
       "in_stock": true,
       "buyback_price": 6000,
       "safe_profit": -7399,
