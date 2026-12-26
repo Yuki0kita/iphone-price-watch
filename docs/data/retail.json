@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T05:36:26+09:00",
+  "checked_at": "2026-12-26T10:15:35+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -20,16 +20,16 @@
       "source": "yahoo",
       "jan": "4549995649314",
       "name": "Apple iPhone 17 Pro Max 512GB シルバー SIMフリー MFYC4J/A[ラッピング不可] KW",
-      "price": 241797,
+      "price": 241699,
       "store": "測定の森Yahoo!ショッピング店",
       "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17797,
-      "cash_profit": -14797,
+      "safe_profit": -17699,
+      "cash_profit": -14699,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27797
+      "required_rise": 27699
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
@@ -94,32 +94,32 @@
     "onepiece-op17": {
       "source": "yahoo",
       "jan": "4582770058406",
-      "name": "【4周年!四皇トレジャーゲットキャンペーンパック：2パック付き】【テープ付き未開封品】ONE PIECE カードゲーム ブースターパック『世界最強の戦士』OP-17 BOX",
-      "price": 9900,
-      "store": "Purple People",
-      "url": "https://store.shopping.yahoo.co.jp/pur-peo/op-17.html",
+      "name": "ONE PIECEカードゲーム ブースターパック 世界最強の戦士 OP-17 [BOX]",
+      "price": 9899,
+      "store": "らいぶshop2号店",
+      "url": "https://store.shopping.yahoo.co.jp/live2/4582770058406.html",
       "in_stock": true,
       "buyback_price": 6000,
-      "safe_profit": -7400,
-      "cash_profit": -4400,
+      "safe_profit": -7399,
+      "cash_profit": -4399,
       "grade": "D",
       "buy_threshold": -7500,
-      "required_rise": 17400
+      "required_rise": 17399
     },
     "pokemon-inferno-x": {
       "source": "yahoo",
       "jan": "4521329431529",
       "name": "ポケモンカードゲーム MEGA 拡張パック インフェルノX BOX 【シュリンク付き未開封品】",
-      "price": 16500,
+      "price": 17500,
       "store": "お宝あっと町田Yahoo!ショップ",
       "url": "https://store.shopping.yahoo.co.jp/otakara-machida/0320250924101.html",
       "in_stock": true,
       "buyback_price": 12000,
-      "safe_profit": -8000,
-      "cash_profit": -5000,
+      "safe_profit": -9000,
+      "cash_profit": -6000,
       "grade": "D",
       "buy_threshold": -1500,
-      "required_rise": 18000
+      "required_rise": 19000
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
