@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T11:53:25+09:00",
+  "checked_at": "2026-12-28T20:44:16+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -19,25 +19,25 @@
     "iphone-17-pro-max-512": {
       "source": "yahoo",
       "jan": "4549995649314",
-      "name": "Apple iPhone 17 Pro Max 512GB シルバー SIMフリー MFYC4J/A[ラッピング不可] KW",
-      "price": 241699,
-      "store": "測定の森Yahoo!ショッピング店",
-      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
+      "name": "Apple iPhone 17 Pro Max 512GB SIMフリー [シルバー] 国内正規品 新品未開封",
+      "price": 241700,
+      "store": "エスアイカメラ(年末年始中も営業・出荷致します)",
+      "url": "https://store.shopping.yahoo.co.jp/shinax/4549995649314.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17699,
-      "cash_profit": -14699,
+      "safe_profit": -17700,
+      "cash_profit": -14700,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27699
+      "required_rise": 27700
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "iPhone17 Pro 256GB シルバー MG854J/A SIMフリー 新品・未使用 本体 2059",
+      "name": "iPhone17 Pro 256GB シルバー MG854J/A SIMフリー 新品・未使用 本体 5865",
       "price": 201980,
       "store": "モバステ",
-      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17pro256gb-s-s-2059.html",
+      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17pro256gb-s-s-5865.html",
       "in_stock": true,
       "buyback_price": 186000,
       "safe_profit": -19480,
@@ -156,8 +156,8 @@
       "jan": "4711377301589",
       "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC グラフィックボード",
       "price": 269800,
-      "store": "XPRICE Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/aprice/4711377301589.html",
+      "store": "総合通販PREMOA Yahoo!店",
+      "url": "https://store.shopping.yahoo.co.jp/sake-premoa/4711377301589.html",
       "in_stock": true,
       "buyback_price": 170900,
       "safe_profit": -102400,
