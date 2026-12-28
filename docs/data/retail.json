@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T07:55:35+09:00",
+  "checked_at": "2026-12-28T11:53:25+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -94,17 +94,17 @@
     "onepiece-op17": {
       "source": "yahoo",
       "jan": "4582770058406",
-      "name": "バンダイ(BANDAI) ONE PIECEカードゲーム ブースターパック 世界最強の戦士【OP-17】 (BOX)24パック入り",
-      "price": 9900,
-      "store": "LCstore Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/kt-sa/4059-000960.html",
+      "name": "ONE PIECEカードゲーム ブースターパック 世界最強の戦士 OP-17 [BOX]",
+      "price": 9879,
+      "store": "らいぶshop2号店",
+      "url": "https://store.shopping.yahoo.co.jp/live2/4582770058406.html",
       "in_stock": true,
       "buyback_price": 6000,
-      "safe_profit": -7400,
-      "cash_profit": -4400,
+      "safe_profit": -7379,
+      "cash_profit": -4379,
       "grade": "D",
       "buy_threshold": -7500,
-      "required_rise": 17400
+      "required_rise": 17379
     },
     "pokemon-inferno-x": {
       "source": "yahoo",
@@ -154,17 +154,17 @@
     "rtx-5070ti-msi-ventus-3x": {
       "source": "yahoo",
       "jan": "4711377301589",
-      "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC G507T-16V3C 16GB GDDR7",
-      "price": 247800,
-      "store": "BNT",
-      "url": "https://store.shopping.yahoo.co.jp/bnt/g507t-16v3c.html",
-      "in_stock": false,
+      "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC グラフィックボード",
+      "price": 269800,
+      "store": "XPRICE Yahoo!店",
+      "url": "https://store.shopping.yahoo.co.jp/aprice/4711377301589.html",
+      "in_stock": true,
       "buyback_price": 170900,
-      "safe_profit": -80400,
-      "cash_profit": -77400,
+      "safe_profit": -102400,
+      "cash_profit": -99400,
       "grade": "D",
       "buy_threshold": 157400,
-      "required_rise": 90400
+      "required_rise": 112400
     },
     "rtx-5060ti-zotac-twin-edge": {
       "source": "yahoo",
