@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T07:36:07+09:00",
+  "checked_at": "2026-12-29T13:40:29+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -19,17 +19,17 @@
     "iphone-17-pro-max-512": {
       "source": "yahoo",
       "jan": "4549995649314",
-      "name": "Apple iPhone 17 Pro Max 512GB SIMフリー [シルバー] 国内正規品 新品未開封",
-      "price": 241700,
-      "store": "エスアイカメラ(年末年始中も営業・出荷致します)",
-      "url": "https://store.shopping.yahoo.co.jp/shinax/4549995649314.html",
+      "name": "Apple iPhone 17 Pro Max 512GB シルバー SIMフリー MFYC4J/A[ラッピング不可] KW",
+      "price": 241699,
+      "store": "測定の森Yahoo!ショッピング店",
+      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17700,
-      "cash_profit": -14700,
+      "safe_profit": -17699,
+      "cash_profit": -14699,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27700
+      "required_rise": 27699
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
@@ -110,16 +110,16 @@
       "source": "yahoo",
       "jan": "4521329431529",
       "name": "ポケモンカードゲーム MEGA 拡張パック インフェルノX BOX 【シュリンク付き未開封品】",
-      "price": 17500,
+      "price": 17000,
       "store": "お宝あっと町田Yahoo!ショップ",
       "url": "https://store.shopping.yahoo.co.jp/otakara-machida/0320250924101.html",
       "in_stock": true,
       "buyback_price": 12000,
-      "safe_profit": -9000,
-      "cash_profit": -6000,
+      "safe_profit": -8500,
+      "cash_profit": -5500,
       "grade": "D",
       "buy_threshold": -1500,
-      "required_rise": 19000
+      "required_rise": 18500
     },
     "rog-xbox-ally-x-1tb": {
       "source": "yahoo",
