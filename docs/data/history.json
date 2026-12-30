@@ -30911,5 +30911,38 @@
     "ok": true,
     "retail_price": 247800,
     "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-30T18:27:03+09:00",
+    "product_id": "iphone-17-pro-max-512",
+    "product_name": "iPhone 17 Pro Max 512GB",
+    "price": 220000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/productDetail/1371/1927",
+    "ok": true,
+    "retail_price": 241672,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-30T18:27:03+09:00",
+    "product_id": "iphone-17-pro-256",
+    "product_name": "iPhone 17 Pro 256GB",
+    "price": 186000,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/productDetail/1374/1936",
+    "ok": true,
+    "retail_price": 208299,
+    "retail_source": "yahoo"
+  },
+  {
+    "timestamp": "2026-12-30T18:27:03+09:00",
+    "product_id": "rog-xbox-ally-x-1tb",
+    "product_name": "ASUS ROG Xbox Ally X 1TB ブラック",
+    "price": 154700,
+    "shop": "買取1丁目",
+    "url": "https://www.1-chome.com/electricAppliance",
+    "ok": true,
+    "retail_price": 186368,
+    "retail_source": "yahoo"
   }
 ]

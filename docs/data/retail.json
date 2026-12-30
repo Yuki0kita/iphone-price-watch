@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T10:56:56+09:00",
+  "checked_at": "2026-12-30T18:27:03+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -19,32 +19,32 @@
     "iphone-17-pro-max-512": {
       "source": "yahoo",
       "jan": "4549995649314",
-      "name": "Apple iPhone 17 Pro Max 512GB シルバー SIMフリー MFYC4J/A[ラッピング不可] KW",
-      "price": 241681,
-      "store": "測定の森Yahoo!ショッピング店",
-      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995649314.html",
+      "name": "新品未開封 Apple iPhone 17 Promax 512GB シルバー MFYC4J/A SIMロック解除済 SIMフリー4549995649314m",
+      "price": 241672,
+      "store": "KizunaStore",
+      "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995649314m.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17681,
-      "cash_profit": -14681,
+      "safe_profit": -17672,
+      "cash_profit": -14672,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27681
+      "required_rise": 27672
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "iPhone17 Pro 256GB シルバー MG854J/A SIMフリー 新品・未使用 本体 5865",
-      "price": 201980,
-      "store": "モバステ",
-      "url": "https://store.shopping.yahoo.co.jp/mobilestation/ip17pro256gb-s-s-5865.html",
+      "name": "Apple iPhone 17 Pro 256GB シルバー SIMフリー MG854J/A[ラッピング不可] KW",
+      "price": 208299,
+      "store": "測定の森Yahoo!ショッピング店",
+      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
       "in_stock": true,
       "buyback_price": 186000,
-      "safe_profit": -19480,
-      "cash_profit": -16480,
+      "safe_profit": -25799,
+      "cash_profit": -22799,
       "grade": "D",
       "buy_threshold": 172500,
-      "required_rise": 29480
+      "required_rise": 35799
     },
     "switch2-multilang": {
       "source": "yahoo",
@@ -125,16 +125,16 @@
       "source": "yahoo",
       "jan": "0199291152984",
       "name": "『新品外箱傷みあり』ASUS ROG Xbox Ally X RC73XA-Z2E24G1T [ブラック]",
-      "price": 186259,
+      "price": 186368,
       "store": "ノア商社Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/noahshoping/0199291152984-wk.html",
       "in_stock": true,
       "buyback_price": 154700,
-      "safe_profit": -35059,
-      "cash_profit": -32059,
+      "safe_profit": -35168,
+      "cash_profit": -32168,
       "grade": "D",
       "buy_threshold": 141200,
-      "required_rise": 45059
+      "required_rise": 45168
     },
     "rtx-5080-asus-astral": {
       "source": "yahoo",
