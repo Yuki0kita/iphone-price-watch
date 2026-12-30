@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T18:27:03+09:00",
+  "checked_at": "2026-12-31T06:58:14+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -20,16 +20,16 @@
       "source": "yahoo",
       "jan": "4549995649314",
       "name": "新品未開封 Apple iPhone 17 Promax 512GB シルバー MFYC4J/A SIMロック解除済 SIMフリー4549995649314m",
-      "price": 241672,
+      "price": 241658,
       "store": "KizunaStore",
       "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995649314m.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17672,
-      "cash_profit": -14672,
+      "safe_profit": -17658,
+      "cash_profit": -14658,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27672
+      "required_rise": 27658
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
@@ -94,10 +94,10 @@
     "onepiece-op17": {
       "source": "yahoo",
       "jan": "4582770058406",
-      "name": "バンダイ(BANDAI) ONE PIECEカードゲーム ブースターパック 世界最強の戦士【OP-17】 (BOX)24パック入り",
+      "name": "【4周年!四皇トレジャーゲットキャンペーンパック：2パック付き】【テープ付き未開封品】ONE PIECE カードゲーム ブースターパック『世界最強の戦士』OP-17 BOX",
       "price": 9900,
-      "store": "LCstore Yahoo!店",
-      "url": "https://store.shopping.yahoo.co.jp/kt-sa/4059-000960.html",
+      "store": "Purple People",
+      "url": "https://store.shopping.yahoo.co.jp/pur-peo/op-17.html",
       "in_stock": true,
       "buyback_price": 6000,
       "safe_profit": -7400,
