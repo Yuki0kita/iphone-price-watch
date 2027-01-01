@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T20:17:07+09:00",
+  "checked_at": "2027-01-02T04:56:59+09:00",
   "products": {
     "iphone-17-256": {
       "source": "yahoo",
@@ -20,31 +20,31 @@
       "source": "yahoo",
       "jan": "4549995649314",
       "name": "新品未開封 Apple iPhone 17 Promax 512GB シルバー MFYC4J/A SIMロック解除済 SIMフリー4549995649314m",
-      "price": 241614,
+      "price": 241604,
       "store": "KizunaStore",
       "url": "https://store.shopping.yahoo.co.jp/ki-zu-na/4549995649314m.html",
       "in_stock": true,
       "buyback_price": 227500,
-      "safe_profit": -17614,
-      "cash_profit": -14614,
+      "safe_profit": -17604,
+      "cash_profit": -14604,
       "grade": "D",
       "buy_threshold": 214000,
-      "required_rise": 27614
+      "required_rise": 27604
     },
     "iphone-17-pro-256": {
       "source": "yahoo",
       "jan": "4549995648294",
-      "name": "Apple iPhone 17 Pro 256GB シルバー SIMフリー MG854J/A[ラッピング不可] KW",
-      "price": 208299,
-      "store": "測定の森Yahoo!ショッピング店",
-      "url": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995648294.html",
+      "name": "Apple iPhone 17 Pro 256GB SIMフリー [シルバー] 国内正規品・新品未開封",
+      "price": 208300,
+      "store": "エスアイカメラ(年末年始中も営業・出荷致します)",
+      "url": "https://store.shopping.yahoo.co.jp/shinax/4549995648294.html",
       "in_stock": true,
       "buyback_price": 186000,
-      "safe_profit": -25799,
-      "cash_profit": -22799,
+      "safe_profit": -25800,
+      "cash_profit": -22800,
       "grade": "D",
       "buy_threshold": 172500,
-      "required_rise": 35799
+      "required_rise": 35800
     },
     "switch2-multilang": {
       "source": "yahoo",
@@ -95,16 +95,16 @@
       "source": "yahoo",
       "jan": "4582770058406",
       "name": "【新品未開封】ONE PIECEカードゲーム ブースターパック 世界最強の戦士【OP-17】 (BOX)24パック入り テープ付き 未開封 ボックス ワンピ バンダイ BANDAI",
-      "price": 9880,
+      "price": 9550,
       "store": "Brass Yahoo!店",
       "url": "https://store.shopping.yahoo.co.jp/brass-esp/4582770058406-004104.html",
       "in_stock": true,
       "buyback_price": 6000,
-      "safe_profit": -7380,
-      "cash_profit": -4380,
+      "safe_profit": -7050,
+      "cash_profit": -4050,
       "grade": "D",
       "buy_threshold": -7500,
-      "required_rise": 17380
+      "required_rise": 17050
     },
     "pokemon-inferno-x": {
       "source": "yahoo",
